@@ -5,7 +5,7 @@
 # Then, from a directory on $SCRATCH that contains logs/:  sbatch $REPO/cluster/validate.sbatch
 # Must end with "VALIDATION PASSED". Runs without any connection to Sherlock.
 #SBATCH --job-name=kmec-validate
-#SBATCH --partition=dev
+#SBATCH --partition=normal
 #SBATCH --cpus-per-task=4
 #SBATCH --mem=16G
 #SBATCH --time=2:00:00

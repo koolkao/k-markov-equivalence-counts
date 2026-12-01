@@ -34,7 +34,7 @@ sbatch $REPO/cluster/validate.sbatch
 
 The job compiles nauty and kmec_cluster into `~/kmec-bin` and runs the setup checks. Then it runs the
 whole pipeline on n = 7 (k = 2..5, split buckets) and n = 8 (k = 6), and compares with
-`results_exact.txt`. An open `sh_dev` session counts against the same `dev` limit and can hold it up. The log must end with `VALIDATION PASSED`.
+`results_exact.txt`. It uses the `normal` partition because `dev` does not accept batch jobs. The log must end with `VALIDATION PASSED`.
 Its first line shows the open-file limit. A partition task needs P + 64 open files (576 for P = 512)
 and stops at once if the node's hard limit is lower. In that case use a smaller P everywhere and
 `MSUB` for large buckets.
