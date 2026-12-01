@@ -16,7 +16,7 @@ echo "host $(hostname) start $(date); open files: soft $(ulimit -Sn), hard $(uli
 hard=$(ulimit -Hn)
 if [ "$hard" != unlimited ] && [ "$hard" -lt 576 ]; then echo "WARNING: hard open-file limit $hard here; P=512 needs 576"; fi
 unset BUCKETS MSUB TIME_CMD
-set +u; module load gcc/12.4.0; set -u
+set +u; module load devel gcc/12.4.0; set -u
 bash "$REPO/cluster/setup_sherlock.sh"
 # The n = 9 jobs run without the gcc module, so test without it too.
 set +u; module unload gcc; set -u
