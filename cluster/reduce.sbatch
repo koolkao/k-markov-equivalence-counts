@@ -1,28 +1,84 @@
 #!/bin/bash
-# Phase 2: count classes in each bucket. One array task per bucket b of P. Submit from the repo root.
-# Run each k range as its own job (see cluster/README.md), e.g.
-#   sbatch --array=0-511 --export=ALL,N=9,P=512,KMIN=7,KMAX=7 cluster/reduce.sbatch
-# If a bucket fails (e.g. out of memory), rerun it as MSUB sub-buckets, one task per J. Sub-buckets
-# split by the KMIN-signature, so even the largest buckets divide evenly:
-#   sbatch --array=0-7 --export=ALL,N=9,P=512,KMIN=7,KMAX=7,B=137,MSUB=8 cluster/reduce.sbatch
-# (with B set, the array index is the sub-bucket J). combine.sh accepts either form per bucket.
-# kmec_cluster refuses to run unless the partition is complete (all DONE files, A003087 total).
+# Phase 2: count classes, many buckets per task (Sherlock wants >= 10 minutes of work per job).
+# Submit from a directory on $SCRATCH that contains logs/ (see cluster/README.md):
+#   sbatch --array=0-31 --export=ALL,TASKS=32,N=9,P=512,KMIN=7,KMAX=7 $REPO/cluster/reduce.sbatch
+# Task i of TASKS takes work items i, i+TASKS, ... The items are, by default, all P buckets.
+#   BUCKETS=229:292:72   only these buckets (colon-separated)
+#   MSUB=8               split each bucket into 8 sub-buckets (for buckets that ran out of memory)
+# TASKS must stay the same when rerunning some array indices. Without --array, use TASKS=1.
+#
+# Runs without any connection to Sherlock. Safe to requeue or rerun: an item is skipped if its
+# result, or a complete split of its bucket, exists for this exact program and partition (lib.sh). A failed
+# item normally does not stop the others, but the task then exits non-zero. Find the cause in
+# res_k*/err/ before rerunning. Each task without failures ends by trying combine.sh, so the last
+# one to finish checks the totals and copies the results to $HOME.
 #SBATCH --job-name=kmec-red
 #SBATCH --partition=normal
 #SBATCH --cpus-per-task=8
 #SBATCH --mem=32G
 #SBATCH --time=12:00:00
+#SBATCH --requeue
+#SBATCH --open-mode=append
 #SBATCH --output=logs/red_%A_%a.log
 set -euo pipefail
-export PATH=$HOME/kmec-bin:$PATH
-BASE=$SCRATCH/kmec/n${N}_P${P}
-RES=$BASE/res_k${KMIN}-${KMAX}
-mkdir -p "$RES"
-if [ -n "${B:-}" ]; then b=$B; msub=$MSUB; j=$SLURM_ARRAY_TASK_ID; else b=$SLURM_ARRAY_TASK_ID; msub=1; j=0; fi
-out=$RES/b${b}_s${j}of${msub}
-rm -f "$out.txt"   # a rerun must not leave an old result beside a new, failed .err
-echo "host $(hostname) bucket $b sub $j/$msub start $(date -Is)"
-/usr/bin/time -v kmec_cluster reduce "$N" "$KMIN" "$KMAX" "$P" "$b" "$msub" "$j" "$SLURM_CPUS_PER_TASK" "$BASE/parts" > "$out.tmp" 2> "$out.err"
-mv "$out.tmp" "$out.txt"
-echo "end $(date -Is)"
-grep -E "Maximum resident|Elapsed" "$out.err" || true
+REPO=${REPO:-$HOME/k-markov-equivalence-counts}
+[ -r "$REPO/cluster/lib.sh" ] && [ -r "$REPO/cluster/combine.sh" ] || { echo "cluster scripts not found in REPO=$REPO"; exit 1; }
+TIME_CMD=${TIME_CMD:-/usr/bin/time -v}
+: "${TASKS:?set TASKS to the number of array tasks (1 without --array)}"
+id=${SLURM_ARRAY_TASK_ID:-0}; MSUB=${MSUB:-1}
+[ "$id" -lt "$TASKS" ] || { echo "array index $id is not below TASKS=$TASKS"; exit 1; }
+export BASE=${BASE:-$SCRATCH/kmec/n${N}_P${P}}
+. "$REPO/cluster/lib.sh"   # sets STAMP and RES
+KEEP=${KEEP:-$HOME/kmec-results}/n${N}_P${P}_k${KMIN}-${KMAX}_$STAMP
+mkdir -p "$RES/err"
+tag=${SLURM_JOB_ID:-local}_${id}_${SLURM_RESTART_COUNT:-0}_$$   # temporary names unique across jobs and nodes
+
+if [ "${BUCKETS+set}" = set ]; then
+  [ -n "$BUCKETS" ] || { echo "BUCKETS is set but empty"; exit 1; }
+  list=${BUCKETS//:/ }
+else
+  list=$(seq 0 $((P-1)))
+fi
+echo "host $(hostname) task $id/$TASKS n=$N P=$P k=$KMIN..$KMAX msub=$MSUB buckets=${BUCKETS:-all} start $(date)"
+echo "REPO=$REPO BASE=$BASE KEEP=$KEEP program=$BINARY stamp=$STAMP"
+
+i=0; ran=0; skipped=0; failed=""
+for b in $list; do
+  for ((j=0; j<MSUB; j++)); do
+    if [ $((i++ % TASKS)) -ne "$id" ]; then continue; fi
+    name=b${b}_s${j}of${MSUB}
+    if [ -s "$RES/$name.txt" ] || complete_set "$RES" "$b" > /dev/null; then skipped=$((skipped+1)); continue; fi
+    tmp=$RES/$name.tmp.$tag; err=$RES/err/$name.err.$tag
+    if $TIME_CMD kmec_cluster reduce "$N" "$KMIN" "$KMAX" "$P" "$b" "$MSUB" "$j" "${SLURM_CPUS_PER_TASK:-4}" "$BASE/parts" > "$tmp" 2> "$err" && [ "$(tail -c 1 "$tmp" | wc -l)" -eq 1 ]; then
+      # (The result must end with a newline: a full disk can cut it short.)
+      if [ "$(make_stamp || true)" != "$STAMP" ]; then
+        rm -f "$tmp"; echo "STOPPED: the program or partition changed while $name was running"; exit 1
+      fi
+      mv -f "$err" "$RES/err/$name.err"; mv -f "$tmp" "$RES/$name.txt"; ran=$((ran+1))
+      echo "$name ok: $(grep -E 'Maximum resident|Elapsed' "$RES/err/$name.err" | tr -s '\t\n' ' ' || true)"
+    else
+      rc=$?; rm -f "$tmp"; failed="$failed $name(rc=$rc)"
+      echo "$name FAILED rc=$rc; see $err"
+    fi
+  done
+done
+echo "ran $ran, skipped $skipped, failed:${failed:- none}; end $(date)"
+[ -z "$failed" ] || exit 1
+
+# Other tasks may still be running; then combine.sh reports a missing bucket, which is expected.
+# A single task that ran every bucket has no such excuse, so there it is an error.
+log=$RES/err/combine.$tag.log
+if bash "$REPO/cluster/combine.sh" "$N" "$P" "$KMIN" "$KMAX" > "$log" 2>&1; then
+  # combine.sh works out the stamp again; copy only if it used the same results as this task.
+  grep -qxF "results: $RES" "$log" || { echo "STOPPED: the program or partition changed before combining"; exit 1; }
+  { echo "# stamp $STAMP"; echo "# program and source sha256:"; sha256sum "$BINARY" "$REPO/kmec_cluster.c"; } >> "$log" 2>/dev/null || true
+  mkdir -p "$KEEP"
+  # Copy, then rename, so that tasks finishing together cannot mix their files.
+  cp "$RES/combined.txt" "$KEEP/.combined.$tag"; mv -f "$KEEP/.combined.$tag" "$KEEP/combined.txt"
+  cp "$log" "$KEEP/.log.$tag"; mv -f "$KEEP/.log.$tag" "$KEEP/combine.log"
+  cat "$log"; echo "results copied to $KEEP"
+elif { [ "$TASKS" -gt 1 ] || [ "${BUCKETS+set}" = set ]; } && grep -q '^FAIL: bucket .* has no complete result' "$log"; then
+  echo "not all buckets are done yet: $(tail -1 "$log")"
+else
+  echo "COMBINE FAILED:"; cat "$log"; exit 1
+fi

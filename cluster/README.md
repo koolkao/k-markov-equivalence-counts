@@ -9,42 +9,57 @@ This runs the two-phase pipeline in `kmec_cluster.c`:
 Expected cost for n = 9: about 20 core-hours for the partition and a few hundred core-hours for the
 reduce. Sherlock's shared partitions are free.
 
-Run every command from the repository root, because Slurm writes the logs to `logs/`.
+All work runs in Slurm batch jobs (`sbatch`). Once submitted, a job keeps running if you log out or
+the connection drops. Do not use `srun`, `nohup` or `tmux` on a login node for this. Sherlock's rules
+for automated tools are in `/etc/agents/AGENTS.md` on the cluster: read them at the start of each
+session. They require at least 10 minutes of work per job (so tasks handle many buckets each) and at
+least 60 seconds between status checks.
 
-## 0. One-time setup (login node)
-
-```
-git clone https://github.com/koolkao/k-markov-equivalence-counts.git
-cd k-markov-equivalence-counts
-bash cluster/setup_sherlock.sh
-```
-
-This builds nauty and kmec_cluster into `~/kmec-bin` and runs checks. It must end with
-"Setup done."; it exits with an error if any check fails. If gcc is too old for
-`-march=x86-64-v2`, run `module load gcc` first and rerun the script.
-
-## 1. Validate on n = 8 (about 15 minutes in total)
+## 0. One-time setup (login node: download only)
 
 ```
-sbatch --array=0-3  --export=ALL,N=8,P=64,M=4,S=64 cluster/partition.sbatch
-# after they finish:
-sbatch --array=0-63 --export=ALL,N=8,P=64,KMIN=6,KMAX=6 cluster/reduce.sbatch
-# after they finish:
-bash cluster/combine.sh 8 64 6 6   # must print ALL CHECKS PASSED, and k=6 must equal results_exact.txt
+cd $HOME && git clone https://github.com/koolkao/k-markov-equivalence-counts.git
+export REPO=$HOME/k-markov-equivalence-counts
+bash $REPO/cluster/setup_sherlock.sh fetch
+mkdir -p $SCRATCH/kmec-run/logs && cd $SCRATCH/kmec-run
 ```
+
+Submit every job from `$SCRATCH/kmec-run`, with `REPO` set: Slurm writes the logs to `logs/` there.
+
+## 1. Build and validate on n = 8 (one job)
+
+```
+sbatch $REPO/cluster/validate.sbatch
+```
+
+The job compiles nauty and kmec_cluster into `~/kmec-bin` and runs the setup checks. Then it runs the
+whole pipeline on n = 7 (k = 2..5, split buckets) and n = 8 (k = 6), and compares with
+`results_exact.txt`. An open `sh_dev` session counts against the same `dev` limit and can hold it up. The log must end with `VALIDATION PASSED`.
+Its first line shows the open-file limit. A partition task needs P + 64 open files (576 for P = 512)
+and stops at once if the node's hard limit is lower. In that case use a smaller P everywhere and
+`MSUB` for large buckets.
 
 ## 2. n = 9: partition
 
 ```
-sbatch --array=0-63 --export=ALL,N=9,P=512,M=64,S=64 cluster/partition.sbatch     # about 62 GB on $SCRATCH
+sbatch --array=0-7 --export=ALL,N=9,P=512,M=8,S=512 $REPO/cluster/partition.sbatch   # about 62 GB on $SCRATCH
 ```
 
-The reduce step refuses to run until all 64 parts are done. To submit the reduce in advance, add
-`--dependency=afterok:<partition job id>`.
+The reduce step refuses to run until all 8 parts are done. If you submit it before the partition has
+finished, always add `--dependency=afterok:<partition job id>`. Never run the same part in two jobs
+at once, and don't rerun the partition once reduce results exist (they would all have to be recomputed).
 
-## 3. n = 9: reduce, one job per k range
+## 3. n = 9: reduce
 
-Memory grows with k, so each large k gets its own job:
+**Pilot first, on the largest buckets**, to set memory, time and the number of tasks:
+
+```
+big=$(bash $REPO/cluster/rank_buckets.sh 9 512 8) && echo $big       # e.g. 229:292:72:...
+sbatch --output=logs/red_%j.log --mem=48G --export=ALL,TASKS=1,BUCKETS=$big,N=9,P=512,KMIN=7,KMAX=7 $REPO/cluster/reduce.sbatch
+# afterwards: seff <jobid>, and the per-bucket memory and time in the log
+```
+
+Wait for the pilot to finish, then submit one array per k range. Memory grows with k; these are starting values:
 
 | k range | `--mem` to start with |
 |---|---|
@@ -54,37 +69,49 @@ Memory grows with k, so each large k gets its own job:
 | `KMIN=6,KMAX=6` | 48G |
 | `KMIN=7,KMAX=7` | 48G |
 
-**Pilot first, on the largest buckets.** The typical bucket is far from the worst case:
-
 ```
-big=$(bash cluster/rank_buckets.sh 9 512 8)       # the 8 largest buckets, e.g. "229,292,72,..."
-sbatch --array=$big --mem=48G --export=ALL,N=9,P=512,KMIN=7,KMAX=7 cluster/reduce.sbatch
-# check memory in the logs ("Maximum resident set size") or with: sacct -j <jobid> --format=JobID,MaxRSS,Elapsed
+sbatch --array=0-31 --mem=48G --export=ALL,TASKS=32,N=9,P=512,KMIN=7,KMAX=7 $REPO/cluster/reduce.sbatch
 ```
 
-Then submit all buckets for each k range, adjusting `--mem` from the pilot. Sherlock limits how many
-jobs one user can have queued (see `sacctmgr show qos normal format=MaxSubmitPU`); if `sbatch`
-refuses, submit one or two k ranges at a time and the next ones when they finish:
+With `TASKS=32`, each task handles 16 buckets. The pilot only measures the slowest k, and the low
+ranges are much faster, so start with `--array=0-7` and `TASKS=8` for k = 2..3 and k = 4. Check the
+first timings before submitting the rest. Use fewer tasks if they would take less than 10 minutes
+each, and more tasks or `--time` if one could exceed 12 hours. Each log's first lines show the
+settings used: with `--export=ALL`, any `BASE`, `KEEP`, `MSUB`, `BUCKETS` or `TIME_CMD` exported in
+your shell also reaches the job.
+On 2026-12-01 the limits of the `normal` QOS were 2000 submitted jobs per user, 3000 per group
+and 512 CPUs per user (64 of these tasks at a time).
+
+**Interruptions.** Results are kept in `res_k<KMIN>-<KMAX>_<stamp>/`. The stamp is a fingerprint of the
+program and the partition, so results from different programs or partitions are never mixed.
+Requeued or resubmitted tasks skip buckets that already have a result there (whole or a complete
+split). Keep the same `TASKS` when you rerun some array indices. Rerunning `validate.sbatch` replaces
+the program only if it changed. Don't change the program or rerun the partition while reduce jobs are
+queued or running: a running task notices after its current bucket and stops, and later ones start
+over in a new directory. Killed tasks can leave `*.tmp.*` files, which are never used.
+
+**When a bucket fails**, the rest of its task normally still runs, but the task ends as failed. If it ran
+out of memory, Slurm may stop the whole task. Find the cause in `res_k*/err/` and the job log first. If it was
+memory, split only the failed buckets (colon-separated) into sub-buckets. Sub-buckets split by the
+KMIN-signature, so even the largest bucket divides evenly:
 
 ```
-sbatch --array=0-511 --mem=16G --export=ALL,N=9,P=512,KMIN=2,KMAX=3 cluster/reduce.sbatch
-sbatch --array=0-511 --mem=32G --export=ALL,N=9,P=512,KMIN=4,KMAX=4 cluster/reduce.sbatch
-sbatch --array=0-511 --mem=48G --export=ALL,N=9,P=512,KMIN=5,KMAX=5 cluster/reduce.sbatch
-sbatch --array=0-511 --mem=48G --export=ALL,N=9,P=512,KMIN=6,KMAX=6 cluster/reduce.sbatch
-sbatch --array=0-511 --mem=48G --export=ALL,N=9,P=512,KMIN=7,KMAX=7 cluster/reduce.sbatch
+sbatch --output=logs/red_%j.log --mem=48G --export=ALL,TASKS=1,BUCKETS=229,MSUB=8,N=9,P=512,KMIN=7,KMAX=7 $REPO/cluster/reduce.sbatch
 ```
 
-**When a bucket fails** (for example, out of memory), rerun just that bucket as sub-buckets.
-Sub-buckets split by the KMIN-signature, so even the largest bucket divides evenly. For example,
-bucket 229 of the k = 7 job, in 8 parts:
-
-```
-sbatch --array=0-7 --mem=48G --export=ALL,N=9,P=512,KMIN=7,KMAX=7,B=229,MSUB=8 cluster/reduce.sbatch
-```
+If the task stopped early, rerun its array index after the split jobs finish. Finished buckets,
+including split ones, are skipped.
 
 ## 4. Combine and check
 
+This happens automatically: every task that finishes without a failure runs `combine.sh`, so the last
+one checks the totals for that k range and copies `combined.txt` and `combine.log` to
+`~/kmec-results/n9_P512_k<KMIN>-<KMAX>_<stamp>/`. If the last task to finish had a failure, rerunning its
+failed buckets triggers the check. The commands below are the same checks by hand; run them in a
+job (for example in an `sh_dev` session), not on a login node:
+
 ```
+cd $REPO
 bash cluster/combine.sh 9 512 2 3
 bash cluster/combine.sh 9 512 4 4
 bash cluster/combine.sh 9 512 5 5
@@ -105,6 +132,8 @@ k = 2 result is an independent cross-check of it.
 
 ## Notes
 
-- `$SCRATCH` files not modified for 90 days are purged. Copy `res_k*/combined.txt` and the logs
-  back to the repository when done.
-- Each partition task opens P bucket files; the script raises `ulimit -n`.
+- `$SCRATCH` files whose contents have not changed for 90 days are purged. **Never touch, rewrite or
+  copy files to avoid the purge: the account is terminated on the first occurrence.** Final results go
+  to `~/kmec-results` automatically. Copy them and the logs back to the repository, then delete the
+  partition files.
+- Each partition task opens P bucket files.

@@ -1,27 +1,44 @@
 #!/usr/bin/env bash
-# One-time setup on a Sherlock login node: build nauty (geng, directg) and kmec_cluster, then run
-# quick checks. Usage, from the repository root:
-#   bash cluster/setup_sherlock.sh
-# Puts binaries in $HOME/kmec-bin and creates logs/ (Slurm does not create log directories).
-# Compute nodes mix Intel and AMD CPUs, so everything is built for x86-64-v2, not -march=native.
-# x86-64-v2 needs GCC >= 11. If the system gcc is older, run `module load gcc` first.
+# One-time setup: build nauty (geng, directg) and kmec_cluster, then run quick checks.
+# Sherlock does not allow compiling or computing on login nodes, so this has two steps:
+#   bash cluster/setup_sherlock.sh fetch     login node: only downloads the nauty source
+#   sbatch $REPO/cluster/validate.sbatch     job: runs this script, then the n = 8 check
+# Puts binaries in $HOME/kmec-bin. Compute nodes mix Intel and AMD CPUs, so everything is built for
+# x86-64-v2, not -march=native. That needs GCC >= 11 (validate.sbatch loads a module).
 # Exits non-zero if any check fails.
 set -euo pipefail
 REPO=$(cd "$(dirname "$0")/.." && pwd)
 BIN=$HOME/kmec-bin; SRC=$HOME/kmec-src
-mkdir -p "$BIN" "$SRC" "$REPO/logs"
+TARBALL=$SRC/nauty2_9_3.tar.gz
+mkdir -p "$BIN" "$SRC"
+# Same checksum as Homebrew's nauty 2.9.3
+check_tarball() { echo "9fc4edae04f88a0f5883985be3b39cf7f898fd6cc96e96b9ee25452743cc1b5b  $1" | sha256sum -c -; }
+if [ "${1:-}" = fetch ]; then
+  if [ ! -s "$TARBALL" ]; then
+    curl -fL -o "$TARBALL.part" https://pallini.di.uniroma1.it/nauty2_9_3.tar.gz || { echo "download failed"; exit 1; }
+    mv "$TARBALL.part" "$TARBALL"
+  fi
+  check_tarball "$TARBALL" || { echo "checksum mismatch: delete $TARBALL and fetch it again"; exit 1; }
+  echo "Fetch done. Next, from a directory on \$SCRATCH that contains logs/: sbatch $REPO/cluster/validate.sbatch"; exit 0
+fi
+[ -n "${SLURM_JOB_ID:-}" ] || { echo "Run this in a job (sbatch $REPO/cluster/validate.sbatch), not on a login node"; exit 1; }
 gcc --version | sed -n 1p
 [ -x /usr/bin/time ] || { echo "/usr/bin/time not found (the sbatch scripts use it)"; exit 1; }
 if [ ! -x "$BIN/directg" ] || [ ! -x "$BIN/geng" ]; then
-  ( cd "$SRC"
-    curl -fL -o nauty2_9_3.tar.gz https://pallini.di.uniroma1.it/nauty2_9_3.tar.gz
-    tar xzf nauty2_9_3.tar.gz
+  [ -s "$TARBALL" ] || { echo "$TARBALL not found; run 'bash $REPO/cluster/setup_sherlock.sh fetch' on a login node first"; exit 1; }
+  check_tarball "$TARBALL" || { echo "checksum mismatch: $TARBALL"; exit 1; }
+  BUILD=${L_SCRATCH_JOB:-$SRC}   # compile on the node's local disk
+  ( cd "$BUILD"
+    tar xzf "$TARBALL"
     cd nauty2_9_3
-    ./configure --enable-generic CFLAGS="-O3 -march=x86-64-v2" > configure.log 2>&1 || { echo "nauty configure failed; see $SRC/nauty2_9_3/configure.log"; exit 1; }
-    make -j8 geng directg > make.log 2>&1 || { echo "nauty build failed; see $SRC/nauty2_9_3/make.log"; exit 1; }
-    cp geng directg "$BIN"/ )
+    ./configure --enable-generic CFLAGS="-O3 -march=x86-64-v2" > configure.log 2>&1 || { echo "nauty configure failed:"; tail -n 80 configure.log; exit 1; }
+    make -j"${SLURM_CPUS_PER_TASK:-1}" geng directg > make.log 2>&1 || { echo "nauty build failed:"; tail -n 80 make.log; exit 1; }
+    for x in geng directg; do cp $x "$BIN/.$x.new.$$"; mv -f "$BIN/.$x.new.$$" "$BIN/$x"; done )
 fi
-gcc -O3 -march=x86-64-v2 -pthread -Wall -o "$BIN/kmec_cluster" "$REPO/kmec_cluster.c"
+gcc -O3 -march=x86-64-v2 -pthread -Wall -o "$BIN/.kmec_cluster.new.$$" "$REPO/kmec_cluster.c"
+# Replace the program only if it changed. Results are tied to its contents (see lib.sh).
+if cmp -s "$BIN/.kmec_cluster.new.$$" "$BIN/kmec_cluster"; then rm -f "$BIN/.kmec_cluster.new.$$"; echo "kmec_cluster unchanged"
+else mv -f "$BIN/.kmec_cluster.new.$$" "$BIN/kmec_cluster"; echo "kmec_cluster installed"; fi
 export PATH=$BIN:$PATH
 fail() { echo "SETUP CHECK FAILED: $*" >&2; exit 1; }
 # nauty reproduces A003087 (unlabeled DAG counts)
@@ -38,5 +55,4 @@ for n in 6 7; do
        <(awk -v n="$n" '!/^#/ && $1==n' "$REPO/results_exact.txt") > /dev/null || fail "kmec_cluster n=$n differs from results_exact.txt"
   echo "kmec_cluster n=$n matches results_exact.txt"
 done
-echo "ulimit -n (open files) = $(ulimit -n); partition tasks open P bucket files each"
 echo "Setup done."
