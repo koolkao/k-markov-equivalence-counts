@@ -26,18 +26,20 @@ mkdir -p $SCRATCH/kmec-run/logs && cd $SCRATCH/kmec-run
 
 Submit every job from `$SCRATCH/kmec-run`, with `REPO` set: Slurm writes the logs to `logs/` there.
 
-## 1. Build and validate on n = 8 (one job)
+## 1. Build and validate on n = 7 and n = 8 (one job)
 
 ```
 sbatch $REPO/cluster/validate.sbatch
 ```
 
 The job compiles nauty and kmec_cluster into `~/kmec-bin` and runs the setup checks. Then it runs the
-whole pipeline on n = 7 (k = 2..5, split buckets) and n = 8 (k = 6), and compares with
+whole pipeline on n = 7 (k = 2..5, split buckets) and n = 8 (k = 2..6), and compares with
 `results_exact.txt`. It uses the `normal` partition because `dev` does not accept batch jobs. The log must end with `VALIDATION PASSED`.
 Its first line shows the open-file limit. A partition task needs P + 64 open files (576 for P = 512)
 and stops at once if the node's hard limit is lower. In that case use a smaller P everywhere and
-`MSUB` for large buckets.
+`MSUB` for large buckets. Also read its `all limits:` block: "max memory size", "virtual memory",
+"data seg size" and "cpu time" should be unlimited. If one is not, an n = 9 bucket can stop with
+`ERROR: out of memory` well below `--mem`; that is a limit problem, not a reason to use `MSUB`.
 
 ## 2. n = 9: partition
 
@@ -46,8 +48,11 @@ sbatch --array=0-7 --export=ALL,N=9,P=512,M=8,S=512 $REPO/cluster/partition.sbat
 ```
 
 The reduce step refuses to run until all 8 parts are done. If you submit it before the partition has
-finished, always add `--dependency=afterok:<partition job id>`. Never run the same part in two jobs
-at once, and don't rerun the partition once reduce results exist (they would all have to be recomputed).
+finished, always add `--dependency=afterok:<partition job id>`. If a partition task fails, that reduce
+job stays pending for ever (`DependencyNeverSatisfied`) and must be cancelled with `scancel`. Each part is written in its own directory and then renamed into `parts/`, with a checksum for every
+bucket file. A finished part is never changed, so rerunning its task does nothing. To redo the
+partition, first move `$SCRATCH/kmec/n9_P512` away. Once all 8 parts are done and no partition job
+is left, delete `parts.tmp/` (killed tasks can leave large files there).
 
 ## 3. n = 9: reduce
 
@@ -83,12 +88,15 @@ On 2026-12-01 the limits of the `normal` QOS were 2000 submitted jobs per user, 
 and 512 CPUs per user (64 of these tasks at a time).
 
 **Interruptions.** Results are kept in `res_k<KMIN>-<KMAX>_<stamp>/`. The stamp is a fingerprint of the
-program and the partition, so results from different programs or partitions are never mixed.
+contents of the program and the partition (no file times), so results from different programs or
+partitions are never mixed. Each task runs its own copy of the program and checks every bucket's
+files before using them.
 Requeued or resubmitted tasks skip buckets that already have a result there (whole or a complete
 split). Keep the same `TASKS` when you rerun some array indices. Rerunning `validate.sbatch` replaces
-the program only if it changed. Don't change the program or rerun the partition while reduce jobs are
-queued or running: a running task notices after its current bucket and stops, and later ones start
-over in a new directory. Killed tasks can leave `*.tmp.*` files, which are never used.
+the program only if it changed. Don't change
+the program or update the repository (`git pull`) while jobs are queued or running: tasks that start
+later would use the new version and a new results directory, and neither directory would be complete.
+Killed tasks can leave `*.tmp.*` files, which are never used.
 
 **When a bucket fails**, the rest of its task normally still runs, but the task ends as failed. If it ran
 out of memory, Slurm may stop the whole task. Find the cause in `res_k*/err/` and the job log first. If it was
@@ -100,7 +108,8 @@ sbatch --output=logs/red_%j.log --mem=48G --export=ALL,TASKS=1,BUCKETS=229,MSUB=
 ```
 
 If the task stopped early, rerun its array index after the split jobs finish. Finished buckets,
-including split ones, are skipped.
+including split ones, are skipped. Rerunning it before the split jobs finish is safe but wastes an
+out-of-memory attempt on the unsplit bucket.
 
 ## 4. Combine and check
 
@@ -129,6 +138,12 @@ The k = 7 run also checks T(9,7) = A007984(9) = 326266056291213.
 
 k = 0..2 is computed on a single machine (`kmec_cluster direct 9 0 2 <threads> 512`). The cluster's
 k = 2 result is an independent cross-check of it.
+
+**When a count is final.** A k range is finished only when its `combined.txt` is in `~/kmec-results`.
+Slurm showing every task as completed is not enough: if an array index was left out or cancelled, the
+other tasks still succeed, and their logs say `NOT FINISHED`. Running `combine.sh` by hand does not
+copy anything to `~/kmec-results`. Accept no k range until all five have finished with the **same stamp**
+and k = 7 matches its known value. That is the main independent check of the partition's contents.
 
 ## Notes
 

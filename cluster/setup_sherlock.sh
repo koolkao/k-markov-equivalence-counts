@@ -7,6 +7,7 @@
 # x86-64-v2, not -march=native. That needs GCC >= 11 (validate.sbatch loads a module).
 # Exits non-zero if any check fails.
 set -euo pipefail
+unset CDPATH
 REPO=$(cd "$(dirname "$0")/.." && pwd)
 BIN=$HOME/kmec-bin; SRC=$HOME/kmec-src
 TARBALL=$SRC/nauty2_9_3.tar.gz
@@ -35,10 +36,12 @@ if [ ! -x "$BIN/directg" ] || [ ! -x "$BIN/geng" ]; then
     make -j"${SLURM_CPUS_PER_TASK:-1}" geng directg > make.log 2>&1 || { echo "nauty build failed:"; tail -n 80 make.log; exit 1; }
     for x in geng directg; do cp $x "$BIN/.$x.new.$$"; mv -f "$BIN/.$x.new.$$" "$BIN/$x"; done )
 fi
-gcc -O3 -march=x86-64-v2 -pthread -Wall -o "$BIN/.kmec_cluster.new.$$" "$REPO/kmec_cluster.c"
+OUT=$(mktemp -d "${L_SCRATCH_JOB:-$SRC}/build.XXXXXX")
+(cd "$OUT" && cp "$REPO/kmec_cluster.c" . && gcc -O3 -march=x86-64-v2 -pthread -Wall -o kmec_cluster kmec_cluster.c)
 # Replace the program only if it changed. Results are tied to its contents (see lib.sh).
-if cmp -s "$BIN/.kmec_cluster.new.$$" "$BIN/kmec_cluster"; then rm -f "$BIN/.kmec_cluster.new.$$"; echo "kmec_cluster unchanged"
-else mv -f "$BIN/.kmec_cluster.new.$$" "$BIN/kmec_cluster"; echo "kmec_cluster installed"; fi
+if cmp -s "$OUT/kmec_cluster" "$BIN/kmec_cluster"; then echo "kmec_cluster unchanged"
+else cp "$OUT/kmec_cluster" "$BIN/.kmec_cluster.new.$$"; mv -f "$BIN/.kmec_cluster.new.$$" "$BIN/kmec_cluster"; echo "kmec_cluster installed"; fi
+rm -rf "$OUT"
 export PATH=$BIN:$PATH
 fail() { echo "SETUP CHECK FAILED: $*" >&2; exit 1; }
 # nauty reproduces A003087 (unlabeled DAG counts)

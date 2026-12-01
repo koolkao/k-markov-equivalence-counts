@@ -1,6 +1,6 @@
 #!/bin/bash -l
-# Setup and the full n = 8 check in one job: builds the binaries, runs the setup checks, then
-# partition, reduce (k = 6) and combine, and compares k = 6 with results_exact.txt.
+# Setup and the n = 7 and n = 8 checks in one job: builds the binaries, runs the setup checks, then
+# partition, reduce (k = 2..6) and combine, and compares with results_exact.txt.
 # First, on a login node:  bash cluster/setup_sherlock.sh fetch
 # Then, from a directory on $SCRATCH that contains logs/:  sbatch $REPO/cluster/validate.sbatch
 # Must end with "VALIDATION PASSED". Runs without any connection to Sherlock.
@@ -13,8 +13,9 @@
 set -euo pipefail
 export REPO=${REPO:-$HOME/k-markov-equivalence-counts}
 echo "host $(hostname) start $(date); open files: soft $(ulimit -Sn), hard $(ulimit -Hn); bash $BASH_VERSION"
-hard=$(ulimit -Hn)
-if [ "$hard" != unlimited ] && [ "$hard" -lt 576 ]; then echo "WARNING: hard open-file limit $hard here; P=512 needs 576"; fi
+echo "all limits:"; ulimit -a
+hard=$(ulimit -Hn); note=""
+if [ "$hard" != unlimited ] && [ "$hard" -lt 576 ]; then note="WARNING: hard open-file limit $hard here; P=512 needs 576"; echo "$note"; fi
 unset BUCKETS MSUB TIME_CMD
 set +u; module load devel gcc/12.4.0; set -u
 bash "$REPO/cluster/setup_sherlock.sh"
@@ -22,7 +23,8 @@ bash "$REPO/cluster/setup_sherlock.sh"
 set +u; module unload gcc; set -u
 export PATH=$HOME/kmec-bin:$PATH
 for x in geng directg kmec_cluster; do
-  if ldd "$HOME/kmec-bin/$x" | grep 'not found'; then echo "VALIDATION FAILED: $x needs a library from the gcc module"; exit 1; fi
+  out=$(ldd "$HOME/kmec-bin/$x")
+  if [[ "$out" == *'not found'* ]]; then echo "$out"; echo "VALIDATION FAILED: $x needs a library from the gcc module"; exit 1; fi
 done
 # Inputs and results of these tests are disposable, so they stay on the node's local disk.
 W=${L_SCRATCH_JOB:?}
@@ -35,13 +37,14 @@ check() {  # n kmin kmax P
   echo "n=$1 k=$2..$3 matches results_exact.txt"
 }
 echo "--- n = 7, k = 2..5, every bucket split in 3"
-export BASE=$W/n7_P16; mkdir -p "$BASE/parts"
-for m in 0 1; do kmec_cluster partition 7 16 2 $m 32 "$SLURM_CPUS_PER_TASK" "$BASE/parts"; done
+export BASE=$W/n7_P16
+for m in 0 1; do SLURM_ARRAY_TASK_ID=$m N=7 P=16 M=2 S=32 bash "$REPO/cluster/partition.sbatch"; done
 N=7 P=16 KMIN=2 KMAX=5 TASKS=1 MSUB=3 bash "$REPO/cluster/reduce.sbatch"
 check 7 2 5 16
-echo "--- n = 8, k = 6"
-export BASE=$W/n8_P64; mkdir -p "$BASE/parts"
-for m in 0 1 2 3; do kmec_cluster partition 8 64 4 $m 64 "$SLURM_CPUS_PER_TASK" "$BASE/parts"; done
-N=8 P=64 KMIN=6 KMAX=6 TASKS=1 bash "$REPO/cluster/reduce.sbatch"
-check 8 6 6 64
-echo "VALIDATION PASSED $(date)"
+echo "--- n = 8, k = 2..6"
+export BASE=$W/n8_P64
+for m in 0 1 2 3; do SLURM_ARRAY_TASK_ID=$m N=8 P=64 M=4 S=64 bash "$REPO/cluster/partition.sbatch"; done
+N=8 P=64 KMIN=2 KMAX=6 TASKS=1 bash "$REPO/cluster/reduce.sbatch"
+check 8 2 6 64
+if [ -n "$note" ]; then echo "$note"; fi
+echo "VALIDATION PASSED $(date)${note:+ (but see the WARNING above)}"

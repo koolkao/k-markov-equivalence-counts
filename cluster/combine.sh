@@ -14,6 +14,7 @@ shopt -s nullglob
 N=$1; P=$2; KMIN=$3; KMAX=$4
 export BASE=${BASE:-$SCRATCH/kmec/n${N}_P${P}}
 . "$(dirname "$0")/lib.sh"
+load_run || exit 1
 A003087=(1 1 2 6 31 302 5984 243668 20286025 3424938010)
 fail() { echo "FAIL: $*" >&2; exit 1; }
 
@@ -36,13 +37,9 @@ for b in $(seq 0 $((P-1))); do
 done
 
 # --- validate the chosen files
-nk=$((KMAX-KMIN+1))
 for f in "${files[@]}"; do
   base=$(basename "$f" .txt); b=${base#b}; b=${b%%_s*}; j=${base#*_s}; j=${j%%of*}; m=${base##*of}
-  hdr=$(sed -n 1p "$f")
-  [[ "$hdr" == "# n $N kmin $KMIN kmax $KMAX P $P b $b msub $m j $j "* ]] || fail "bad header in $f: $hdr"
-  awk -v n="$N" -v k0="$KMIN" -v nk="$nk" '!/^#/ { if (NF!=4 || $1!=n || $2!=k0+c || $3!~/^[0-9]+$/ || $4!~/^[0-9]+$/) bad=1; c++ } END { exit (bad || c!=nk) }' "$f" \
-    || fail "$f: expected $nk complete rows, k = $KMIN..$KMAX"
+  valid_result "$f" "$b" "$m" "$j" || fail "bad header or rows in $f"
   err=$RES/err/$base.err
   if [ -f "$err" ] && grep -q ERROR "$err"; then fail "ERROR in $err"; fi
 done
