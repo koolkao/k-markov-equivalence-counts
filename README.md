@@ -18,7 +18,7 @@ independent methods are used:
 
 1. **Labeled enumeration** (n <= 7): every labeled DAG is enumerated, its d-separation statements are
    computed, and distinct statement sets are counted.
-2. **Isomorphism classes** (n <= 8, exact): every unlabeled DAG is generated with nauty
+2. **Isomorphism classes** (n <= 9, exact; n = 9 with `kmec_cluster`): every unlabeled DAG is generated with nauty
    (`geng | directg -a`). Each k-signature is put in canonical form, together with the size of its
    automorphism group. Then U(n,k) is the number of distinct canonical forms, and
    T(n,k) = sum of n!/|Aut| over them.
@@ -35,26 +35,26 @@ labeled), and k = 2..7 on a cluster in `runs/n9_sherlock/`.
 
 | n \ k | 0 | 1 | 2 | 3 | 4 | 5 | 6 | 7 |
 |---|---|---|---|---|---|---|---|---|
-| 2 | 2 | | | | | | |
-| 3 | 8 | 11 | | | | | |
-| 4 | 49 | 137 | 185 | | | | |
-| 5 | 462 | 2962 | 7452 | 8782 | | | |
-| 6 | 6424 | 99640 | 554950 | 982070 | 1067825 | | |
-| 7 | 129425 | 4882180 | 66029917 | 213365427 | 299380027 | 312510571 | |
-| 8 | 3731508 | 336500148 | 11541823368 | 78287488144 | 169675040344 | 207448216176 | 212133402500 |
+| 2 | 2 | | | | | | | |
+| 3 | 8 | 11 | | | | | | |
+| 4 | 49 | 137 | 185 | | | | | |
+| 5 | 462 | 2962 | 7452 | 8782 | | | | |
+| 6 | 6424 | 99640 | 554950 | 982070 | 1067825 | | | |
+| 7 | 129425 | 4882180 | 66029917 | 213365427 | 299380027 | 312510571 | | |
+| 8 | 3731508 | 336500148 | 11541823368 | 78287488144 | 169675040344 | 207448216176 | 212133402500 | |
 | 9 | 152424420 | 32030990331 | 2812354404747 | 44292191218995 | 172484703213465 | 286147426247409 | 322454556480321 | 326266056291213 |
 
 ### Up to isomorphism, U(n,k)
 
 | n \ k | 0 | 1 | 2 | 3 | 4 | 5 | 6 | 7 |
 |---|---|---|---|---|---|---|---|---|
-| 2 | 2 | | | | | | |
-| 3 | 4 | 5 | | | | | |
-| 4 | 9 | 16 | 20 | | | | |
-| 5 | 21 | 64 | 122 | 142 | | | |
-| 6 | 56 | 329 | 1222 | 2015 | 2201 | | |
-| 7 | 164 | 2094 | 18101 | 52851 | 73453 | 76907 | |
-| 8 | 557 | 16512 | 365185 | 2222128 | 4715964 | 5766867 | 5903878 |
+| 2 | 2 | | | | | | | |
+| 3 | 4 | 5 | | | | | | |
+| 4 | 9 | 16 | 20 | | | | | |
+| 5 | 21 | 64 | 122 | 142 | | | | |
+| 6 | 56 | 329 | 1222 | 2015 | 2201 | | | |
+| 7 | 164 | 2094 | 18101 | 52851 | 73453 | 76907 | | |
+| 8 | 557 | 16512 | 365185 | 2222128 | 4715964 | 5766867 | 5903878 | |
 | 9 | 2223 | 160371 | 9420143 | 133553328 | 506979090 | 837814895 | 944864700 | 956383654 |
 
 The right edge of this table (2, 5, 20, 142, 2201, 76907, 5903878, 956383654) is the number of ordinary
@@ -134,7 +134,9 @@ python3 tests/recount_ref.py 5
   - All five k ranges share one fingerprint of programs and partition (`6b3621e3ce4f71a5`), and
     `combine.sh` passed its checks for each. The per-bucket results are included and re-sum to the same
     totals.
-  - About 816 core-hours. Two buckets that needed more than 48 GB were counted as 8 sub-buckets each.
+  - About 816 core-hours. Two buckets that exceeded 48 GB at k = 7 were counted as 8 sub-buckets each
+    (bucket 365 for k >= 4, bucket 139 for k >= 6).
+  - Each k range was computed once: T(9,3..6) and U(9,3..7) have no outside value to compare with.
 - **Row n = 7 with hashed signatures (`kmec2.c`), now confirmed exactly by `kmec_iso.c`.** The run has to use 128-bit fingerprints of the signatures, so
   a collision could merge two classes, but nothing can split one. Three runs with different hash
   initializations give identical counts:
@@ -159,13 +161,14 @@ with a control query that finds A007984). None of these were found:
 - the unlabeled Markov equivalence class counts 2, 5, 20, 142, 2201.
 
 The n = 8 terms were added later, in v1.1.0, the n = 9 terms for k <= 2 in v1.2.0, and the rest of
-row n = 9 in v1.3.0. `oeis_search_2026-12-02.txt` records searches for each new n = 9 term (k = 3..7 and the unlabeled
-Markov class count), with a control query that finds A007984; none was found.
+row n = 9 in v1.3.0. `oeis_search_2026-12-02.txt` records searches for each new n = 9 term (labeled k = 3..6, unlabeled
+k = 3..7), with a control query (T(9,7)) that finds A007984; none of the new terms was found.
 
 A full-text review of the literature found no published counts of these classes for 1 <= k <= n-3.
 The k = 0 columns are known (see above). For unlabeled essential graphs, the counts up to n = 5 are implicit in
-Andersson, Madigan and Perlman (1997) and Volf and Studeny (1999); n = 6..9 (2201, 76907,
-5903878, 956383654) were not found.
+Andersson, Madigan and Perlman (1997) and Volf and Studeny (1999); n = 6, 7 and 8 (2201, 76907,
+5903878) were not found. The n = 9 term, 956383654, postdates that review and is checked only by the
+OEIS search above.
 
 ## References
 

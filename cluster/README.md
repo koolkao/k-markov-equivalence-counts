@@ -6,8 +6,8 @@ This runs the two-phase pipeline in `kmec_cluster.c`:
 2. **Reduce:** each bucket counts its own classes exactly.
 3. **Combine:** sums the buckets and checks everything.
 
-Expected cost for n = 9: about 20 core-hours for the partition and a few hundred core-hours for the
-reduce. Sherlock's shared partitions are free.
+Cost of the n = 9 run (2026-12-01, allocated time): 36 core-hours for the partition and about 780
+for the reduce, k = 2..7 (record in `runs/n9_sherlock/`). Sherlock's shared partitions are free.
 
 All work runs in Slurm batch jobs (`sbatch`). Once submitted, a job keeps running if you log out or
 the connection drops. Do not use `srun`, `nohup` or `tmux` on a login node for this. Sherlock's rules

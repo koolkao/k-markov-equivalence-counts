@@ -1,12 +1,16 @@
-# OEIS searches made 2026-12-02 for the new n = 9 terms (https://oeis.org/search?q=...&fmt=data)
-term                       q=44292191218995                                     hits=0
-term                       q=172484703213465                                    hits=0
-term                       q=286147426247409                                    hits=0
-term                       q=322454556480321                                    hits=0
-term                       q=133553328                                          hits=0
-term                       q=506979090                                          hits=0
-term                       q=837814895                                          hits=0
-term                       q=944864700                                          hits=0
-term                       q=956383654                                          hits=0
-term                       q=76907,5903878,956383654                            hits=0
-control: A007984           q=326266056291213                                    hits=1 A007984
+# OEIS searches made 2026-12-02 for the n = 9 terms (https://oeis.org/search?q=...&fmt=data); hits, then A-numbers found
+term               q=44292191218995                           hits=0 []
+term               q=172484703213465                          hits=0 []
+term               q=286147426247409                          hits=0 []
+term               q=322454556480321                          hits=0 []
+term               q=133553328                                hits=0 []
+term               q=506979090                                hits=0 []
+term               q=837814895                                hits=0 []
+term               q=944864700                                hits=0 []
+term               q=956383654                                hits=0 []
+term               q=76907,5903878,956383654                  hits=0 []
+term               q=152424420,32030990331,2812354404747      hits=0 []
+term               q=2223,160371,9420143                      hits=0 []
+term               q=3731508,336500148,11541823368            hits=0 []
+term               q=557,16512,365185,2222128                 hits=0 []
+control: A007984   q=326266056291213                          hits=1 [A007984 ]
