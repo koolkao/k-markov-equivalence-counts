@@ -27,13 +27,14 @@ All counts in `results_exact.txt` are exact.
 
 ## Results
 
-All counts are in `results_exact.txt`, with columns n, k, labeled, unlabeled. Row n = 9 (k <= 2) is in
-`results_n9_k0-2.txt`, with columns n, k, unlabeled, labeled.
+All counts are in `results_exact.txt`, with columns n, k, labeled, unlabeled. The two n = 9 runs are
+recorded separately: k <= 2 on one machine in `results_n9_k0-2.txt` (columns n, k, unlabeled,
+labeled), and k = 2..7 on a cluster in `runs/n9_sherlock/`.
 
 ### Labeled DAGs, T(n,k)
 
-| n \ k | 0 | 1 | 2 | 3 | 4 | 5 | 6 |
-|---|---|---|---|---|---|---|---|
+| n \ k | 0 | 1 | 2 | 3 | 4 | 5 | 6 | 7 |
+|---|---|---|---|---|---|---|---|---|
 | 2 | 2 | | | | | | |
 | 3 | 8 | 11 | | | | | |
 | 4 | 49 | 137 | 185 | | | | |
@@ -41,12 +42,12 @@ All counts are in `results_exact.txt`, with columns n, k, labeled, unlabeled. Ro
 | 6 | 6424 | 99640 | 554950 | 982070 | 1067825 | | |
 | 7 | 129425 | 4882180 | 66029917 | 213365427 | 299380027 | 312510571 | |
 | 8 | 3731508 | 336500148 | 11541823368 | 78287488144 | 169675040344 | 207448216176 | 212133402500 |
-| 9 | 152424420 | 32030990331 | 2812354404747 | | | | |
+| 9 | 152424420 | 32030990331 | 2812354404747 | 44292191218995 | 172484703213465 | 286147426247409 | 322454556480321 | 326266056291213 |
 
 ### Up to isomorphism, U(n,k)
 
-| n \ k | 0 | 1 | 2 | 3 | 4 | 5 | 6 |
-|---|---|---|---|---|---|---|---|
+| n \ k | 0 | 1 | 2 | 3 | 4 | 5 | 6 | 7 |
+|---|---|---|---|---|---|---|---|---|
 | 2 | 2 | | | | | | |
 | 3 | 4 | 5 | | | | | |
 | 4 | 9 | 16 | 20 | | | | |
@@ -54,11 +55,9 @@ All counts are in `results_exact.txt`, with columns n, k, labeled, unlabeled. Ro
 | 6 | 56 | 329 | 1222 | 2015 | 2201 | | |
 | 7 | 164 | 2094 | 18101 | 52851 | 73453 | 76907 | |
 | 8 | 557 | 16512 | 365185 | 2222128 | 4715964 | 5766867 | 5903878 |
-| 9 | 2223 | 160371 | 9420143 | | | | |
+| 9 | 2223 | 160371 | 9420143 | 133553328 | 506979090 | 837814895 | 944864700 | 956383654 |
 
-Row n = 9 so far covers k = 0, 1, 2 only (`results_n9_k0-2.txt`); k = 3..7 need a cluster (see `cluster/`).
-
-The right edge of this table (2, 5, 20, 142, 2201, 76907, 5903878) is the number of ordinary
+The right edge of this table (2, 5, 20, 142, 2201, 76907, 5903878, 956383654) is the number of ordinary
 Markov equivalence classes (essential graphs) up to isomorphism.
 
 ## Programs
@@ -69,7 +68,7 @@ Markov equivalence classes (essential graphs) up to isomorphism.
 | `kmec2.c` | Node-by-node DAG enumeration; bitmask Bayes-ball d-separation; 128-bit streamed fingerprints; sharded hash set; pthreads. Usage: `./kmec2 n [kmax] [threads] [seed]` (the built-in usage message omits `seed`) | n <= 7 |
 | `kmec_unl.c` | Unlabeled counts: exact labeled classes, each canonicalized over all n! relabelings; also counts unlabeled DAGs as a check | n <= 6 |
 | `kmec_iso.c` + `run_iso.sh` | Exact labeled and unlabeled counts from nauty's unlabeled DAGs. Canonical forms use relabelings restricted to isomorphism-invariant vertex cells; the number of minimizing relabelings is |Aut|. `run_iso.sh` checks the DAG count against A003087 and fails on any warning | n <= 8 |
-| `kmec_cluster.c` + `cluster/` | Same exact method as `kmec_iso.c`, for n = 9. `direct` mode counts on one machine (memory grows with k); `partition`/`reduce` modes split the DAGs into buckets by a class invariant so a Slurm cluster can count each bucket separately. See `cluster/README.md` | n <= 9 |
+| `kmec_cluster.c` + `cluster/` | Same exact method as `kmec_iso.c`, for n = 9 (row n = 9 of the tables). `direct` mode counts on one machine (memory grows with k); `partition`/`reduce` modes split the DAGs into buckets by a class invariant so a Slurm cluster can count each bucket separately. See `cluster/README.md` | n <= 9 |
 | `kmec_ref.py` | Independent reference using networkx `is_d_separator` (needs networkx >= 3.3) | n <= 5 |
 | `tests/test_bayesball.c` | Checks kmec2's Bayes-ball routine against moralization d-separation on random DAGs, n = 3..8 | |
 | `tests/recount_ref.py` | Independent Python recount with its own d-separation and canonicalization, labeled and unlabeled | n <= 5 |
@@ -128,6 +127,14 @@ python3 tests/recount_ref.py 5
     class sets) is unchanged.
   - The same counting code reproduces row n = 7 of `results_exact.txt` in `direct` mode, and rows
     n = 7 and 8 in cluster mode (bucket sums equal the exact counts).
+- **Row n = 9, k = 2..7 (Sherlock cluster, `cluster/` at a163b72; record in `runs/n9_sherlock/`).**
+  - `kmec_cluster.c` is unchanged since v1.2.0. The 8 partition parts generated 3424938010 =
+    A003087(9) DAGs, and in every k range the bucket results together kept all of them.
+  - T(9,7) = A007984(9) = 326266056291213, and T(9,2), U(9,2) equal the single-machine run above.
+  - All five k ranges share one fingerprint of programs and partition (`6b3621e3ce4f71a5`), and
+    `combine.sh` passed its checks for each. The per-bucket results are included and re-sum to the same
+    totals.
+  - About 816 core-hours. Two buckets that needed more than 48 GB were counted as 8 sub-buckets each.
 - **Row n = 7 with hashed signatures (`kmec2.c`), now confirmed exactly by `kmec_iso.c`.** The run has to use 128-bit fingerprints of the signatures, so
   a collision could merge two classes, but nothing can split one. Three runs with different hash
   initializations give identical counts:
@@ -151,12 +158,14 @@ with a control query that finds A007984). None of these were found:
 - any interior n = 7 term;
 - the unlabeled Markov equivalence class counts 2, 5, 20, 142, 2201.
 
-The n = 8 terms were added later, in v1.1.0, and the n = 9 terms for k <= 2 in v1.2.0.
+The n = 8 terms were added later, in v1.1.0, the n = 9 terms for k <= 2 in v1.2.0, and the rest of
+row n = 9 in v1.3.0. `oeis_search_2026-12-02.txt` records searches for each new n = 9 term (k = 3..7 and the unlabeled
+Markov class count), with a control query that finds A007984; none was found.
 
 A full-text review of the literature found no published counts of these classes for 1 <= k <= n-3.
 The k = 0 columns are known (see above). For unlabeled essential graphs, the counts up to n = 5 are implicit in
-Andersson, Madigan and Perlman (1997) and Volf and Studeny (1999); n = 6, 7 and 8 (2201, 76907,
-5903878) were not found.
+Andersson, Madigan and Perlman (1997) and Volf and Studeny (1999); n = 6..9 (2201, 76907,
+5903878, 956383654) were not found.
 
 ## References
 

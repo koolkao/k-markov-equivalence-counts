@@ -1,0 +1,10 @@
+results: $SCRATCH/kmec/n9_P512/res_k2-3_6b3621e3ce4f71a5
+partition OK: 8 parts, 3424938010 DAGs
+reduce OK: 512 result files, kept total 3424938010
+# n k labeled unlabeled
+9 2 2812354404747 9420143
+9 3 44292191218995 133553328
+OK   T(9,2), U(9,2) = separate single-machine run (results_n9_k0-2.txt)
+ALL CHECKS PASSED
+# stamp 6b3621e3ce4f71a5
+# program sha256: 4f4877af02dfca2a3b5f3e3833d247671207bd7dbe17cdb51772b314ef164d42  -

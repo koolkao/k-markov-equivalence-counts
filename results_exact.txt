@@ -1,4 +1,4 @@
-# n k labeled unlabeled  (exact; kmec_iso.c via run_iso.sh; n=2..6 also by kmec.c/kmec_unl.c)
+# n k labeled unlabeled  (exact; n<=8 kmec_iso.c via run_iso.sh, n=2..6 also by kmec.c/kmec_unl.c; n=9 kmec_cluster: k<=2 direct, k>=3 on a cluster, see runs/n9_sherlock)
 2 0 2 2
 3 0 8 4
 3 1 11 5
@@ -27,3 +27,11 @@
 8 4 169675040344 4715964
 8 5 207448216176 5766867
 8 6 212133402500 5903878
+9 0 152424420 2223
+9 1 32030990331 160371
+9 2 2812354404747 9420143
+9 3 44292191218995 133553328
+9 4 172484703213465 506979090
+9 5 286147426247409 837814895
+9 6 322454556480321 944864700
+9 7 326266056291213 956383654

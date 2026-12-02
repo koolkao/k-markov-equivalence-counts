@@ -1,0 +1,1557 @@
+== b0_s0of1.txt
+# n 9 kmin 5 kmax 5 P 512 b 0 msub 1 j 0 read 5498255 kept 5498255
+9 5 2617546 884556595944
+== b1_s0of1.txt
+# n 9 kmin 5 kmax 5 P 512 b 1 msub 1 j 0 read 4234194 kept 4234194
+9 5 1212962 413705672100
+== b2_s0of1.txt
+# n 9 kmin 5 kmax 5 P 512 b 2 msub 1 j 0 read 6574714 kept 6574714
+9 5 2945162 1030457847636
+== b3_s0of1.txt
+# n 9 kmin 5 kmax 5 P 512 b 3 msub 1 j 0 read 4288545 kept 4288545
+9 5 1282972 430241726376
+== b4_s0of1.txt
+# n 9 kmin 5 kmax 5 P 512 b 4 msub 1 j 0 read 4175669 kept 4175669
+9 5 1397589 481429691064
+== b5_s0of1.txt
+# n 9 kmin 5 kmax 5 P 512 b 5 msub 1 j 0 read 5017891 kept 5017891
+9 5 1071804 355758316956
+== b6_s0of1.txt
+# n 9 kmin 5 kmax 5 P 512 b 6 msub 1 j 0 read 3148390 kept 3148390
+9 5 809168 273970519704
+== b7_s0of1.txt
+# n 9 kmin 5 kmax 5 P 512 b 7 msub 1 j 0 read 5320706 kept 5320706
+9 5 1547842 520543149084
+== b8_s0of1.txt
+# n 9 kmin 5 kmax 5 P 512 b 8 msub 1 j 0 read 5425824 kept 5425824
+9 5 1187798 397327820904
+== b9_s0of1.txt
+# n 9 kmin 5 kmax 5 P 512 b 9 msub 1 j 0 read 5712082 kept 5712082
+9 5 1059816 360232285393
+== b10_s0of1.txt
+# n 9 kmin 5 kmax 5 P 512 b 10 msub 1 j 0 read 30421766 kept 30421766
+9 5 4099144 1432719701280
+== b11_s0of1.txt
+# n 9 kmin 5 kmax 5 P 512 b 11 msub 1 j 0 read 3517665 kept 3517665
+9 5 926435 315093445380
+== b12_s0of1.txt
+# n 9 kmin 5 kmax 5 P 512 b 12 msub 1 j 0 read 4440668 kept 4440668
+9 5 1324650 450068957604
+== b13_s0of1.txt
+# n 9 kmin 5 kmax 5 P 512 b 13 msub 1 j 0 read 5400379 kept 5400379
+9 5 1149144 394198012782
+== b14_s0of1.txt
+# n 9 kmin 5 kmax 5 P 512 b 14 msub 1 j 0 read 3654462 kept 3654462
+9 5 888267 298560083472
+== b15_s0of1.txt
+# n 9 kmin 5 kmax 5 P 512 b 15 msub 1 j 0 read 8240040 kept 8240040
+9 5 3832619 1273888338408
+== b16_s0of1.txt
+# n 9 kmin 5 kmax 5 P 512 b 16 msub 1 j 0 read 5582839 kept 5582839
+9 5 1404078 485537578848
+== b17_s0of1.txt
+# n 9 kmin 5 kmax 5 P 512 b 17 msub 1 j 0 read 4015235 kept 4015235
+9 5 1210235 405884433780
+== b18_s0of1.txt
+# n 9 kmin 5 kmax 5 P 512 b 18 msub 1 j 0 read 6119363 kept 6119363
+9 5 1444706 490688475228
+== b19_s0of1.txt
+# n 9 kmin 5 kmax 5 P 512 b 19 msub 1 j 0 read 13698715 kept 13698715
+9 5 3959906 1346178510936
+== b20_s0of1.txt
+# n 9 kmin 5 kmax 5 P 512 b 20 msub 1 j 0 read 9169799 kept 9169799
+9 5 1390955 477779427090
+== b21_s0of1.txt
+# n 9 kmin 5 kmax 5 P 512 b 21 msub 1 j 0 read 3339296 kept 3339296
+9 5 1029797 354699757692
+== b22_s0of1.txt
+# n 9 kmin 5 kmax 5 P 512 b 22 msub 1 j 0 read 5407818 kept 5407818
+9 5 1172938 392325423840
+== b23_s0of1.txt
+# n 9 kmin 5 kmax 5 P 512 b 23 msub 1 j 0 read 6425139 kept 6425139
+9 5 2169491 749813451912
+== b24_s0of1.txt
+# n 9 kmin 5 kmax 5 P 512 b 24 msub 1 j 0 read 6953505 kept 6953505
+9 5 1971292 661713152184
+== b25_s0of1.txt
+# n 9 kmin 5 kmax 5 P 512 b 25 msub 1 j 0 read 3871391 kept 3871391
+9 5 1154068 389007450720
+== b26_s0of1.txt
+# n 9 kmin 5 kmax 5 P 512 b 26 msub 1 j 0 read 4204715 kept 4204715
+9 5 1660932 576719575740
+== b27_s0of1.txt
+# n 9 kmin 5 kmax 5 P 512 b 27 msub 1 j 0 read 3970649 kept 3970649
+9 5 1022311 348088825476
+== b28_s0of1.txt
+# n 9 kmin 5 kmax 5 P 512 b 28 msub 1 j 0 read 3875382 kept 3875382
+9 5 1147171 387444158766
+== b29_s0of1.txt
+# n 9 kmin 5 kmax 5 P 512 b 29 msub 1 j 0 read 3929264 kept 3929264
+9 5 928486 317092522320
+== b30_s0of1.txt
+# n 9 kmin 5 kmax 5 P 512 b 30 msub 1 j 0 read 3641859 kept 3641859
+9 5 1200496 413123143608
+== b31_s0of1.txt
+# n 9 kmin 5 kmax 5 P 512 b 31 msub 1 j 0 read 18251861 kept 18251861
+9 5 2217303 750918957516
+== b32_s0of1.txt
+# n 9 kmin 5 kmax 5 P 512 b 32 msub 1 j 0 read 6041303 kept 6041303
+9 5 1527361 525699168120
+== b33_s0of1.txt
+# n 9 kmin 5 kmax 5 P 512 b 33 msub 1 j 0 read 8358519 kept 8358519
+9 5 2482432 848905468740
+== b34_s0of1.txt
+# n 9 kmin 5 kmax 5 P 512 b 34 msub 1 j 0 read 4768652 kept 4768652
+9 5 1200323 409963346352
+== b35_s0of1.txt
+# n 9 kmin 5 kmax 5 P 512 b 35 msub 1 j 0 read 4426850 kept 4426850
+9 5 1189805 411492343500
+== b36_s0of1.txt
+# n 9 kmin 5 kmax 5 P 512 b 36 msub 1 j 0 read 3721071 kept 3721071
+9 5 1113657 383015601108
+== b37_s0of1.txt
+# n 9 kmin 5 kmax 5 P 512 b 37 msub 1 j 0 read 3307711 kept 3307711
+9 5 959509 328270198536
+== b38_s0of1.txt
+# n 9 kmin 5 kmax 5 P 512 b 38 msub 1 j 0 read 8945294 kept 8945294
+9 5 1472740 510769802340
+== b39_s0of1.txt
+# n 9 kmin 5 kmax 5 P 512 b 39 msub 1 j 0 read 10184538 kept 10184538
+9 5 1125075 379236482100
+== b40_s0of1.txt
+# n 9 kmin 5 kmax 5 P 512 b 40 msub 1 j 0 read 5935451 kept 5935451
+9 5 1629759 553550858784
+== b41_s0of1.txt
+# n 9 kmin 5 kmax 5 P 512 b 41 msub 1 j 0 read 10204875 kept 10204875
+9 5 2280554 773449471116
+== b42_s0of1.txt
+# n 9 kmin 5 kmax 5 P 512 b 42 msub 1 j 0 read 3536668 kept 3536668
+9 5 1249746 429961591080
+== b43_s0of1.txt
+# n 9 kmin 5 kmax 5 P 512 b 43 msub 1 j 0 read 5788034 kept 5788034
+9 5 1692233 585809418600
+== b44_s0of1.txt
+# n 9 kmin 5 kmax 5 P 512 b 44 msub 1 j 0 read 6646974 kept 6646974
+9 5 1836847 627152443596
+== b45_s0of1.txt
+# n 9 kmin 5 kmax 5 P 512 b 45 msub 1 j 0 read 7049063 kept 7049063
+9 5 1827227 627634304388
+== b46_s0of1.txt
+# n 9 kmin 5 kmax 5 P 512 b 46 msub 1 j 0 read 6943720 kept 6943720
+9 5 1627218 552137124420
+== b47_s0of1.txt
+# n 9 kmin 5 kmax 5 P 512 b 47 msub 1 j 0 read 4510215 kept 4510215
+9 5 1199644 414646050924
+== b48_s0of1.txt
+# n 9 kmin 5 kmax 5 P 512 b 48 msub 1 j 0 read 4413122 kept 4413122
+9 5 940599 320534028864
+== b49_s0of1.txt
+# n 9 kmin 5 kmax 5 P 512 b 49 msub 1 j 0 read 4897673 kept 4897673
+9 5 1204135 409998584520
+== b50_s0of1.txt
+# n 9 kmin 5 kmax 5 P 512 b 50 msub 1 j 0 read 4518380 kept 4518380
+9 5 1076733 366059569680
+== b51_s0of1.txt
+# n 9 kmin 5 kmax 5 P 512 b 51 msub 1 j 0 read 42121037 kept 42121037
+9 5 5154123 1738742621616
+== b52_s0of1.txt
+# n 9 kmin 5 kmax 5 P 512 b 52 msub 1 j 0 read 15488736 kept 15488736
+9 5 3383177 1157164344504
+== b53_s0of1.txt
+# n 9 kmin 5 kmax 5 P 512 b 53 msub 1 j 0 read 5397519 kept 5397519
+9 5 1538006 524780558316
+== b54_s0of1.txt
+# n 9 kmin 5 kmax 5 P 512 b 54 msub 1 j 0 read 5500618 kept 5500618
+9 5 1200548 408252708486
+== b55_s0of1.txt
+# n 9 kmin 5 kmax 5 P 512 b 55 msub 1 j 0 read 4603635 kept 4603635
+9 5 995639 333780986952
+== b56_s0of1.txt
+# n 9 kmin 5 kmax 5 P 512 b 56 msub 1 j 0 read 13115324 kept 13115324
+9 5 3938713 1383694108524
+== b57_s0of1.txt
+# n 9 kmin 5 kmax 5 P 512 b 57 msub 1 j 0 read 6087489 kept 6087489
+9 5 1354983 463332347100
+== b58_s0of1.txt
+# n 9 kmin 5 kmax 5 P 512 b 58 msub 1 j 0 read 4703085 kept 4703085
+9 5 859918 288607762800
+== b59_s0of1.txt
+# n 9 kmin 5 kmax 5 P 512 b 59 msub 1 j 0 read 4002135 kept 4002135
+9 5 1100262 372148210980
+== b60_s0of1.txt
+# n 9 kmin 5 kmax 5 P 512 b 60 msub 1 j 0 read 4497276 kept 4497276
+9 5 1074229 365249235204
+== b61_s0of1.txt
+# n 9 kmin 5 kmax 5 P 512 b 61 msub 1 j 0 read 4002552 kept 4002552
+9 5 1198172 402248651364
+== b62_s0of1.txt
+# n 9 kmin 5 kmax 5 P 512 b 62 msub 1 j 0 read 6636267 kept 6636267
+9 5 1454780 488156682888
+== b63_s0of1.txt
+# n 9 kmin 5 kmax 5 P 512 b 63 msub 1 j 0 read 2836387 kept 2836387
+9 5 668674 224200483920
+== b64_s0of1.txt
+# n 9 kmin 5 kmax 5 P 512 b 64 msub 1 j 0 read 4928823 kept 4928823
+9 5 1823193 626824042740
+== b65_s0of1.txt
+# n 9 kmin 5 kmax 5 P 512 b 65 msub 1 j 0 read 6823219 kept 6823219
+9 5 1533697 506726151120
+== b66_s0of1.txt
+# n 9 kmin 5 kmax 5 P 512 b 66 msub 1 j 0 read 9418744 kept 9418744
+9 5 2846425 969295667004
+== b67_s0of1.txt
+# n 9 kmin 5 kmax 5 P 512 b 67 msub 1 j 0 read 9285845 kept 9285845
+9 5 4579983 1545867503082
+== b68_s0of1.txt
+# n 9 kmin 5 kmax 5 P 512 b 68 msub 1 j 0 read 5658450 kept 5658450
+9 5 2120659 737645410152
+== b69_s0of1.txt
+# n 9 kmin 5 kmax 5 P 512 b 69 msub 1 j 0 read 19159179 kept 19159179
+9 5 3458572 1168623837108
+== b70_s0of1.txt
+# n 9 kmin 5 kmax 5 P 512 b 70 msub 1 j 0 read 5562168 kept 5562168
+9 5 2843972 998082369900
+== b71_s0of1.txt
+# n 9 kmin 5 kmax 5 P 512 b 71 msub 1 j 0 read 4375748 kept 4375748
+9 5 1213901 416782737000
+== b72_s0of1.txt
+# n 9 kmin 5 kmax 5 P 512 b 72 msub 1 j 0 read 3673149 kept 3673149
+9 5 1062885 362839173816
+== b73_s0of1.txt
+# n 9 kmin 5 kmax 5 P 512 b 73 msub 1 j 0 read 9281736 kept 9281736
+9 5 2203871 763132198752
+== b74_s0of1.txt
+# n 9 kmin 5 kmax 5 P 512 b 74 msub 1 j 0 read 4678043 kept 4678043
+9 5 1296414 442673210700
+== b75_s0of1.txt
+# n 9 kmin 5 kmax 5 P 512 b 75 msub 1 j 0 read 6834787 kept 6834787
+9 5 1613585 546211796760
+== b76_s0of1.txt
+# n 9 kmin 5 kmax 5 P 512 b 76 msub 1 j 0 read 7150770 kept 7150770
+9 5 1395207 466753862988
+== b77_s0of1.txt
+# n 9 kmin 5 kmax 5 P 512 b 77 msub 1 j 0 read 4488927 kept 4488927
+9 5 1127820 377924868972
+== b78_s0of1.txt
+# n 9 kmin 5 kmax 5 P 512 b 78 msub 1 j 0 read 8255695 kept 8255695
+9 5 1603513 549190158048
+== b79_s0of1.txt
+# n 9 kmin 5 kmax 5 P 512 b 79 msub 1 j 0 read 4297870 kept 4297870
+9 5 1048706 353637660096
+== b80_s0of1.txt
+# n 9 kmin 5 kmax 5 P 512 b 80 msub 1 j 0 read 6436346 kept 6436346
+9 5 1445578 490172928364
+== b81_s0of1.txt
+# n 9 kmin 5 kmax 5 P 512 b 81 msub 1 j 0 read 4045453 kept 4045453
+9 5 815205 276340519980
+== b82_s0of1.txt
+# n 9 kmin 5 kmax 5 P 512 b 82 msub 1 j 0 read 5381267 kept 5381267
+9 5 1098771 368518096044
+== b83_s0of1.txt
+# n 9 kmin 5 kmax 5 P 512 b 83 msub 1 j 0 read 4902119 kept 4902119
+9 5 1362688 455408797284
+== b84_s0of1.txt
+# n 9 kmin 5 kmax 5 P 512 b 84 msub 1 j 0 read 14667440 kept 14667440
+9 5 1888023 634911587604
+== b85_s0of1.txt
+# n 9 kmin 5 kmax 5 P 512 b 85 msub 1 j 0 read 9472378 kept 9472378
+9 5 2596044 887029110324
+== b86_s0of1.txt
+# n 9 kmin 5 kmax 5 P 512 b 86 msub 1 j 0 read 5838416 kept 5838416
+9 5 1841693 603595753047
+== b87_s0of1.txt
+# n 9 kmin 5 kmax 5 P 512 b 87 msub 1 j 0 read 5770895 kept 5770895
+9 5 1294536 432890471160
+== b88_s0of1.txt
+# n 9 kmin 5 kmax 5 P 512 b 88 msub 1 j 0 read 4322749 kept 4322749
+9 5 1257697 428792279580
+== b89_s0of1.txt
+# n 9 kmin 5 kmax 5 P 512 b 89 msub 1 j 0 read 5413393 kept 5413393
+9 5 1310359 440809868772
+== b90_s0of1.txt
+# n 9 kmin 5 kmax 5 P 512 b 90 msub 1 j 0 read 3731321 kept 3731321
+9 5 1057885 358437518712
+== b91_s0of1.txt
+# n 9 kmin 5 kmax 5 P 512 b 91 msub 1 j 0 read 9889760 kept 9889760
+9 5 1810266 621097019928
+== b92_s0of1.txt
+# n 9 kmin 5 kmax 5 P 512 b 92 msub 1 j 0 read 3735482 kept 3735482
+9 5 1233928 420794750916
+== b93_s0of1.txt
+# n 9 kmin 5 kmax 5 P 512 b 93 msub 1 j 0 read 4144104 kept 4144104
+9 5 1501845 522561316788
+== b94_s0of1.txt
+# n 9 kmin 5 kmax 5 P 512 b 94 msub 1 j 0 read 15079713 kept 15079713
+9 5 4196016 1374931405548
+== b95_s0of1.txt
+# n 9 kmin 5 kmax 5 P 512 b 95 msub 1 j 0 read 3930624 kept 3930624
+9 5 826666 273535131564
+== b96_s0of1.txt
+# n 9 kmin 5 kmax 5 P 512 b 96 msub 1 j 0 read 3781881 kept 3781881
+9 5 1077621 366154071525
+== b97_s0of1.txt
+# n 9 kmin 5 kmax 5 P 512 b 97 msub 1 j 0 read 9304050 kept 9304050
+9 5 1678654 572918819760
+== b98_s0of1.txt
+# n 9 kmin 5 kmax 5 P 512 b 98 msub 1 j 0 read 10252552 kept 10252552
+9 5 2188513 745563234780
+== b99_s0of1.txt
+# n 9 kmin 5 kmax 5 P 512 b 99 msub 1 j 0 read 10451612 kept 10451612
+9 5 3521609 1246070883960
+== b100_s0of1.txt
+# n 9 kmin 5 kmax 5 P 512 b 100 msub 1 j 0 read 5645630 kept 5645630
+9 5 1286397 445217902920
+== b101_s0of1.txt
+# n 9 kmin 5 kmax 5 P 512 b 101 msub 1 j 0 read 3716358 kept 3716358
+9 5 927920 314899800012
+== b102_s0of1.txt
+# n 9 kmin 5 kmax 5 P 512 b 102 msub 1 j 0 read 7502818 kept 7502818
+9 5 1558934 534025409400
+== b103_s0of1.txt
+# n 9 kmin 5 kmax 5 P 512 b 103 msub 1 j 0 read 11493903 kept 11493903
+9 5 2540323 862062001488
+== b104_s0of1.txt
+# n 9 kmin 5 kmax 5 P 512 b 104 msub 1 j 0 read 7224338 kept 7224338
+9 5 1323334 452754774864
+== b105_s0of1.txt
+# n 9 kmin 5 kmax 5 P 512 b 105 msub 1 j 0 read 5861295 kept 5861295
+9 5 1229126 417836356812
+== b106_s0of1.txt
+# n 9 kmin 5 kmax 5 P 512 b 106 msub 1 j 0 read 7049142 kept 7049142
+9 5 2329294 790678918008
+== b107_s0of1.txt
+# n 9 kmin 5 kmax 5 P 512 b 107 msub 1 j 0 read 3173065 kept 3173065
+9 5 886304 302116520160
+== b108_s0of1.txt
+# n 9 kmin 5 kmax 5 P 512 b 108 msub 1 j 0 read 3643181 kept 3643181
+9 5 1064187 362114136216
+== b109_s0of1.txt
+# n 9 kmin 5 kmax 5 P 512 b 109 msub 1 j 0 read 5452217 kept 5452217
+9 5 1254335 426048160680
+== b110_s0of1.txt
+# n 9 kmin 5 kmax 5 P 512 b 110 msub 1 j 0 read 3931638 kept 3931638
+9 5 1448229 501234048000
+== b111_s0of1.txt
+# n 9 kmin 5 kmax 5 P 512 b 111 msub 1 j 0 read 6428509 kept 6428509
+9 5 1301931 438251458680
+== b112_s0of1.txt
+# n 9 kmin 5 kmax 5 P 512 b 112 msub 1 j 0 read 3439228 kept 3439228
+9 5 937389 320749319520
+== b113_s0of1.txt
+# n 9 kmin 5 kmax 5 P 512 b 113 msub 1 j 0 read 4516569 kept 4516569
+9 5 1179071 393938323380
+== b114_s0of1.txt
+# n 9 kmin 5 kmax 5 P 512 b 114 msub 1 j 0 read 11501052 kept 11501052
+9 5 2856527 998530798356
+== b115_s0of1.txt
+# n 9 kmin 5 kmax 5 P 512 b 115 msub 1 j 0 read 5236984 kept 5236984
+9 5 1466134 494485436340
+== b116_s0of1.txt
+# n 9 kmin 5 kmax 5 P 512 b 116 msub 1 j 0 read 4770981 kept 4770981
+9 5 1123696 384139783440
+== b117_s0of1.txt
+# n 9 kmin 5 kmax 5 P 512 b 117 msub 1 j 0 read 6471917 kept 6471917
+9 5 1577178 547131057768
+== b118_s0of1.txt
+# n 9 kmin 5 kmax 5 P 512 b 118 msub 1 j 0 read 5052641 kept 5052641
+9 5 1507834 516871672632
+== b119_s0of1.txt
+# n 9 kmin 5 kmax 5 P 512 b 119 msub 1 j 0 read 9804206 kept 9804206
+9 5 1221407 418609326492
+== b120_s0of1.txt
+# n 9 kmin 5 kmax 5 P 512 b 120 msub 1 j 0 read 4906285 kept 4906285
+9 5 1283279 436194151857
+== b121_s0of1.txt
+# n 9 kmin 5 kmax 5 P 512 b 121 msub 1 j 0 read 7302330 kept 7302330
+9 5 1590683 534960519660
+== b122_s0of1.txt
+# n 9 kmin 5 kmax 5 P 512 b 122 msub 1 j 0 read 12736930 kept 12736930
+9 5 3461457 1198926935388
+== b123_s0of1.txt
+# n 9 kmin 5 kmax 5 P 512 b 123 msub 1 j 0 read 5485581 kept 5485581
+9 5 1826683 636685670628
+== b124_s0of1.txt
+# n 9 kmin 5 kmax 5 P 512 b 124 msub 1 j 0 read 5244610 kept 5244610
+9 5 1586315 535510216836
+== b125_s0of1.txt
+# n 9 kmin 5 kmax 5 P 512 b 125 msub 1 j 0 read 6497188 kept 6497188
+9 5 1911142 664123889772
+== b126_s0of1.txt
+# n 9 kmin 5 kmax 5 P 512 b 126 msub 1 j 0 read 7322319 kept 7322319
+9 5 1479896 506648950668
+== b127_s0of1.txt
+# n 9 kmin 5 kmax 5 P 512 b 127 msub 1 j 0 read 16555677 kept 16555677
+9 5 4069246 1428800775192
+== b128_s0of1.txt
+# n 9 kmin 5 kmax 5 P 512 b 128 msub 1 j 0 read 4636458 kept 4636458
+9 5 888063 300006697410
+== b129_s0of1.txt
+# n 9 kmin 5 kmax 5 P 512 b 129 msub 1 j 0 read 4430010 kept 4430010
+9 5 1098570 368329741920
+== b130_s0of1.txt
+# n 9 kmin 5 kmax 5 P 512 b 130 msub 1 j 0 read 5243213 kept 5243213
+9 5 1243805 419050266012
+== b131_s0of1.txt
+# n 9 kmin 5 kmax 5 P 512 b 131 msub 1 j 0 read 4795092 kept 4795092
+9 5 1066050 361039990500
+== b132_s0of1.txt
+# n 9 kmin 5 kmax 5 P 512 b 132 msub 1 j 0 read 5426986 kept 5426986
+9 5 1804062 628716567024
+== b133_s0of1.txt
+# n 9 kmin 5 kmax 5 P 512 b 133 msub 1 j 0 read 5169894 kept 5169894
+9 5 1221988 420233796360
+== b134_s0of1.txt
+# n 9 kmin 5 kmax 5 P 512 b 134 msub 1 j 0 read 7555748 kept 7555748
+9 5 3733231 1309946188572
+== b135_s0of1.txt
+# n 9 kmin 5 kmax 5 P 512 b 135 msub 1 j 0 read 11524252 kept 11524252
+9 5 4150089 1460277669060
+== b136_s0of1.txt
+# n 9 kmin 5 kmax 5 P 512 b 136 msub 1 j 0 read 6510719 kept 6510719
+9 5 1869591 642914242740
+== b137_s0of1.txt
+# n 9 kmin 5 kmax 5 P 512 b 137 msub 1 j 0 read 5901944 kept 5901944
+9 5 1349996 453437251596
+== b138_s0of1.txt
+# n 9 kmin 5 kmax 5 P 512 b 138 msub 1 j 0 read 4670088 kept 4670088
+9 5 981165 335560576680
+== b139_s0of1.txt
+# n 9 kmin 5 kmax 5 P 512 b 139 msub 1 j 0 read 18632575 kept 18632575
+9 5 12089856 4238812308024
+== b140_s0of1.txt
+# n 9 kmin 5 kmax 5 P 512 b 140 msub 1 j 0 read 4492807 kept 4492807
+9 5 1189231 399310654680
+== b141_s0of1.txt
+# n 9 kmin 5 kmax 5 P 512 b 141 msub 1 j 0 read 3984679 kept 3984679
+9 5 1031636 348870207924
+== b142_s0of1.txt
+# n 9 kmin 5 kmax 5 P 512 b 142 msub 1 j 0 read 3123993 kept 3123993
+9 5 865241 294155381772
+== b143_s0of1.txt
+# n 9 kmin 5 kmax 5 P 512 b 143 msub 1 j 0 read 6302921 kept 6302921
+9 5 1285926 431135379864
+== b144_s0of1.txt
+# n 9 kmin 5 kmax 5 P 512 b 144 msub 1 j 0 read 2768775 kept 2768775
+9 5 792263 269605956396
+== b145_s0of1.txt
+# n 9 kmin 5 kmax 5 P 512 b 145 msub 1 j 0 read 4297021 kept 4297021
+9 5 1004101 341379041220
+== b146_s0of1.txt
+# n 9 kmin 5 kmax 5 P 512 b 146 msub 1 j 0 read 3570422 kept 3570422
+9 5 810165 275970192120
+== b147_s0of1.txt
+# n 9 kmin 5 kmax 5 P 512 b 147 msub 1 j 0 read 5397176 kept 5397176
+9 5 1252570 430958011680
+== b148_s0of1.txt
+# n 9 kmin 5 kmax 5 P 512 b 148 msub 1 j 0 read 4295330 kept 4295330
+9 5 1117469 378794819214
+== b149_s0of1.txt
+# n 9 kmin 5 kmax 5 P 512 b 149 msub 1 j 0 read 5007539 kept 5007539
+9 5 1383505 470513904840
+== b150_s0of1.txt
+# n 9 kmin 5 kmax 5 P 512 b 150 msub 1 j 0 read 5063748 kept 5063748
+9 5 1263714 427847905800
+== b151_s0of1.txt
+# n 9 kmin 5 kmax 5 P 512 b 151 msub 1 j 0 read 4406873 kept 4406873
+9 5 928015 312885158166
+== b152_s0of1.txt
+# n 9 kmin 5 kmax 5 P 512 b 152 msub 1 j 0 read 13985175 kept 13985175
+9 5 3827646 1330419623904
+== b153_s0of1.txt
+# n 9 kmin 5 kmax 5 P 512 b 153 msub 1 j 0 read 22522657 kept 22522657
+9 5 2790247 977407635456
+== b154_s0of1.txt
+# n 9 kmin 5 kmax 5 P 512 b 154 msub 1 j 0 read 12635435 kept 12635435
+9 5 2511629 850856749848
+== b155_s0of1.txt
+# n 9 kmin 5 kmax 5 P 512 b 155 msub 1 j 0 read 39244389 kept 39244389
+9 5 9063085 3065532636348
+== b156_s0of1.txt
+# n 9 kmin 5 kmax 5 P 512 b 156 msub 1 j 0 read 3491256 kept 3491256
+9 5 1017758 341170904340
+== b157_s0of1.txt
+# n 9 kmin 5 kmax 5 P 512 b 157 msub 1 j 0 read 10075235 kept 10075235
+9 5 4370719 1538058383820
+== b158_s0of1.txt
+# n 9 kmin 5 kmax 5 P 512 b 158 msub 1 j 0 read 5094255 kept 5094255
+9 5 2055100 710487558900
+== b159_s0of1.txt
+# n 9 kmin 5 kmax 5 P 512 b 159 msub 1 j 0 read 5871238 kept 5871238
+9 5 1339329 445785207840
+== b160_s0of1.txt
+# n 9 kmin 5 kmax 5 P 512 b 160 msub 1 j 0 read 4055472 kept 4055472
+9 5 1009964 343170084222
+== b161_s0of1.txt
+# n 9 kmin 5 kmax 5 P 512 b 161 msub 1 j 0 read 4837783 kept 4837783
+9 5 1123457 379418905404
+== b162_s0of1.txt
+# n 9 kmin 5 kmax 5 P 512 b 162 msub 1 j 0 read 4838682 kept 4838682
+9 5 1385305 476930640096
+== b163_s0of1.txt
+# n 9 kmin 5 kmax 5 P 512 b 163 msub 1 j 0 read 5077241 kept 5077241
+9 5 1011805 349834888116
+== b164_s0of1.txt
+# n 9 kmin 5 kmax 5 P 512 b 164 msub 1 j 0 read 4544249 kept 4544249
+9 5 1103110 373305314340
+== b165_s0of1.txt
+# n 9 kmin 5 kmax 5 P 512 b 165 msub 1 j 0 read 7742837 kept 7742837
+9 5 1667510 570857709240
+== b166_s0of1.txt
+# n 9 kmin 5 kmax 5 P 512 b 166 msub 1 j 0 read 5637120 kept 5637120
+9 5 1586099 551336472540
+== b167_s0of1.txt
+# n 9 kmin 5 kmax 5 P 512 b 167 msub 1 j 0 read 7814797 kept 7814797
+9 5 2580906 896998442508
+== b168_s0of1.txt
+# n 9 kmin 5 kmax 5 P 512 b 168 msub 1 j 0 read 4729139 kept 4729139
+9 5 1150220 386598909060
+== b169_s0of1.txt
+# n 9 kmin 5 kmax 5 P 512 b 169 msub 1 j 0 read 11300222 kept 11300222
+9 5 2028315 704344907448
+== b170_s0of1.txt
+# n 9 kmin 5 kmax 5 P 512 b 170 msub 1 j 0 read 5236253 kept 5236253
+9 5 1163604 394918317612
+== b171_s0of1.txt
+# n 9 kmin 5 kmax 5 P 512 b 171 msub 1 j 0 read 4953679 kept 4953679
+9 5 1269411 425180867328
+== b172_s0of1.txt
+# n 9 kmin 5 kmax 5 P 512 b 172 msub 1 j 0 read 6386815 kept 6386815
+9 5 1585722 535405803744
+== b173_s0of1.txt
+# n 9 kmin 5 kmax 5 P 512 b 173 msub 1 j 0 read 3637435 kept 3637435
+9 5 994842 338946997788
+== b174_s0of1.txt
+# n 9 kmin 5 kmax 5 P 512 b 174 msub 1 j 0 read 8717401 kept 8717401
+9 5 2807958 964058635512
+== b175_s0of1.txt
+# n 9 kmin 5 kmax 5 P 512 b 175 msub 1 j 0 read 3661015 kept 3661015
+9 5 1020163 344760934644
+== b176_s0of1.txt
+# n 9 kmin 5 kmax 5 P 512 b 176 msub 1 j 0 read 4458425 kept 4458425
+9 5 1229150 422809474752
+== b177_s0of1.txt
+# n 9 kmin 5 kmax 5 P 512 b 177 msub 1 j 0 read 5124779 kept 5124779
+9 5 1242755 421479591876
+== b178_s0of1.txt
+# n 9 kmin 5 kmax 5 P 512 b 178 msub 1 j 0 read 3440775 kept 3440775
+9 5 959866 324661890420
+== b179_s0of1.txt
+# n 9 kmin 5 kmax 5 P 512 b 179 msub 1 j 0 read 4605022 kept 4605022
+9 5 1356493 464433638760
+== b180_s0of1.txt
+# n 9 kmin 5 kmax 5 P 512 b 180 msub 1 j 0 read 43210018 kept 43210018
+9 5 5598429 1894037867064
+== b181_s0of1.txt
+# n 9 kmin 5 kmax 5 P 512 b 181 msub 1 j 0 read 4399392 kept 4399392
+9 5 1268651 436455434520
+== b182_s0of1.txt
+# n 9 kmin 5 kmax 5 P 512 b 182 msub 1 j 0 read 2879178 kept 2879178
+9 5 844277 286281304344
+== b183_s0of1.txt
+# n 9 kmin 5 kmax 5 P 512 b 183 msub 1 j 0 read 3359210 kept 3359210
+9 5 825387 279566787024
+== b184_s0of1.txt
+# n 9 kmin 5 kmax 5 P 512 b 184 msub 1 j 0 read 5081553 kept 5081553
+9 5 1101735 374578834644
+== b185_s0of1.txt
+# n 9 kmin 5 kmax 5 P 512 b 185 msub 1 j 0 read 11214301 kept 11214301
+9 5 3100389 1045302809292
+== b186_s0of1.txt
+# n 9 kmin 5 kmax 5 P 512 b 186 msub 1 j 0 read 3934195 kept 3934195
+9 5 1138243 387509606316
+== b187_s0of1.txt
+# n 9 kmin 5 kmax 5 P 512 b 187 msub 1 j 0 read 4275962 kept 4275962
+9 5 1086546 369974155824
+== b188_s0of1.txt
+# n 9 kmin 5 kmax 5 P 512 b 188 msub 1 j 0 read 4799355 kept 4799355
+9 5 1259465 435188672352
+== b189_s0of1.txt
+# n 9 kmin 5 kmax 5 P 512 b 189 msub 1 j 0 read 8010908 kept 8010908
+9 5 2399606 813718469340
+== b190_s0of1.txt
+# n 9 kmin 5 kmax 5 P 512 b 190 msub 1 j 0 read 2936114 kept 2936114
+9 5 713337 242052624324
+== b191_s0of1.txt
+# n 9 kmin 5 kmax 5 P 512 b 191 msub 1 j 0 read 4337711 kept 4337711
+9 5 1222513 407162497392
+== b192_s0of1.txt
+# n 9 kmin 5 kmax 5 P 512 b 192 msub 1 j 0 read 5255779 kept 5255779
+9 5 1336142 454767288192
+== b193_s0of1.txt
+# n 9 kmin 5 kmax 5 P 512 b 193 msub 1 j 0 read 5103751 kept 5103751
+9 5 1064317 358796524338
+== b194_s0of1.txt
+# n 9 kmin 5 kmax 5 P 512 b 194 msub 1 j 0 read 6670872 kept 6670872
+9 5 1468033 504051161292
+== b195_s0of1.txt
+# n 9 kmin 5 kmax 5 P 512 b 195 msub 1 j 0 read 3335238 kept 3335238
+9 5 1004459 344514230424
+== b196_s0of1.txt
+# n 9 kmin 5 kmax 5 P 512 b 196 msub 1 j 0 read 3789915 kept 3789915
+9 5 933988 316491716268
+== b197_s0of1.txt
+# n 9 kmin 5 kmax 5 P 512 b 197 msub 1 j 0 read 4672272 kept 4672272
+9 5 1191024 397692958320
+== b198_s0of1.txt
+# n 9 kmin 5 kmax 5 P 512 b 198 msub 1 j 0 read 4183072 kept 4183072
+9 5 1104181 373482187848
+== b199_s0of1.txt
+# n 9 kmin 5 kmax 5 P 512 b 199 msub 1 j 0 read 4623359 kept 4623359
+9 5 1260016 438095607768
+== b200_s0of1.txt
+# n 9 kmin 5 kmax 5 P 512 b 200 msub 1 j 0 read 4614353 kept 4614353
+9 5 1339753 459731159370
+== b201_s0of1.txt
+# n 9 kmin 5 kmax 5 P 512 b 201 msub 1 j 0 read 5690856 kept 5690856
+9 5 1808286 619244574480
+== b202_s0of1.txt
+# n 9 kmin 5 kmax 5 P 512 b 202 msub 1 j 0 read 7354263 kept 7354263
+9 5 1410740 480663735804
+== b203_s0of1.txt
+# n 9 kmin 5 kmax 5 P 512 b 203 msub 1 j 0 read 4200792 kept 4200792
+9 5 1166741 396105388812
+== b204_s0of1.txt
+# n 9 kmin 5 kmax 5 P 512 b 204 msub 1 j 0 read 4891236 kept 4891236
+9 5 1460793 501310784016
+== b205_s0of1.txt
+# n 9 kmin 5 kmax 5 P 512 b 205 msub 1 j 0 read 5405294 kept 5405294
+9 5 1238155 417799194372
+== b206_s0of1.txt
+# n 9 kmin 5 kmax 5 P 512 b 206 msub 1 j 0 read 12032374 kept 12032374
+9 5 3516800 1230717823524
+== b207_s0of1.txt
+# n 9 kmin 5 kmax 5 P 512 b 207 msub 1 j 0 read 5448014 kept 5448014
+9 5 1401161 479561209344
+== b208_s0of1.txt
+# n 9 kmin 5 kmax 5 P 512 b 208 msub 1 j 0 read 8093165 kept 8093165
+9 5 2694575 915534905292
+== b209_s0of1.txt
+# n 9 kmin 5 kmax 5 P 512 b 209 msub 1 j 0 read 3772487 kept 3772487
+9 5 982137 333621894060
+== b210_s0of1.txt
+# n 9 kmin 5 kmax 5 P 512 b 210 msub 1 j 0 read 4047769 kept 4047769
+9 5 1010353 336987383040
+== b211_s0of1.txt
+# n 9 kmin 5 kmax 5 P 512 b 211 msub 1 j 0 read 3938735 kept 3938735
+9 5 1078962 364502977020
+== b212_s0of1.txt
+# n 9 kmin 5 kmax 5 P 512 b 212 msub 1 j 0 read 7765687 kept 7765687
+9 5 1684351 578811315096
+== b213_s0of1.txt
+# n 9 kmin 5 kmax 5 P 512 b 213 msub 1 j 0 read 4107758 kept 4107758
+9 5 1051318 351905074668
+== b214_s0of1.txt
+# n 9 kmin 5 kmax 5 P 512 b 214 msub 1 j 0 read 6178281 kept 6178281
+9 5 1117276 374287106970
+== b215_s0of1.txt
+# n 9 kmin 5 kmax 5 P 512 b 215 msub 1 j 0 read 8372864 kept 8372864
+9 5 1982735 682671276252
+== b216_s0of1.txt
+# n 9 kmin 5 kmax 5 P 512 b 216 msub 1 j 0 read 3541503 kept 3541503
+9 5 1263769 433893319020
+== b217_s0of1.txt
+# n 9 kmin 5 kmax 5 P 512 b 217 msub 1 j 0 read 6129725 kept 6129725
+9 5 1509184 519422705928
+== b218_s0of1.txt
+# n 9 kmin 5 kmax 5 P 512 b 218 msub 1 j 0 read 4831497 kept 4831497
+9 5 1225844 418132389654
+== b219_s0of1.txt
+# n 9 kmin 5 kmax 5 P 512 b 219 msub 1 j 0 read 8189381 kept 8189381
+9 5 1257594 425355007140
+== b220_s0of1.txt
+# n 9 kmin 5 kmax 5 P 512 b 220 msub 1 j 0 read 4513934 kept 4513934
+9 5 956194 322465519728
+== b221_s0of1.txt
+# n 9 kmin 5 kmax 5 P 512 b 221 msub 1 j 0 read 3754142 kept 3754142
+9 5 1145614 391482708372
+== b222_s0of1.txt
+# n 9 kmin 5 kmax 5 P 512 b 222 msub 1 j 0 read 4997999 kept 4997999
+9 5 1040245 355162227840
+== b223_s0of1.txt
+# n 9 kmin 5 kmax 5 P 512 b 223 msub 1 j 0 read 6647400 kept 6647400
+9 5 1487080 510844484304
+== b224_s0of1.txt
+# n 9 kmin 5 kmax 5 P 512 b 224 msub 1 j 0 read 10495343 kept 10495343
+9 5 1337954 446651736552
+== b225_s0of1.txt
+# n 9 kmin 5 kmax 5 P 512 b 225 msub 1 j 0 read 27619526 kept 27619526
+9 5 8536234 2975769125532
+== b226_s0of1.txt
+# n 9 kmin 5 kmax 5 P 512 b 226 msub 1 j 0 read 4962128 kept 4962128
+9 5 1041722 350342184528
+== b227_s0of1.txt
+# n 9 kmin 5 kmax 5 P 512 b 227 msub 1 j 0 read 4594343 kept 4594343
+9 5 1016348 346409217000
+== b228_s0of1.txt
+# n 9 kmin 5 kmax 5 P 512 b 228 msub 1 j 0 read 4286125 kept 4286125
+9 5 1031374 350918014860
+== b229_s0of1.txt
+# n 9 kmin 5 kmax 5 P 512 b 229 msub 1 j 0 read 15940719 kept 15940719
+9 5 3966737 1386658569492
+== b230_s0of1.txt
+# n 9 kmin 5 kmax 5 P 512 b 230 msub 1 j 0 read 7524207 kept 7524207
+9 5 1368256 462590676324
+== b231_s0of1.txt
+# n 9 kmin 5 kmax 5 P 512 b 231 msub 1 j 0 read 4253357 kept 4253357
+9 5 1075904 360019913148
+== b232_s0of1.txt
+# n 9 kmin 5 kmax 5 P 512 b 232 msub 1 j 0 read 7414585 kept 7414585
+9 5 2730515 935826925572
+== b233_s0of1.txt
+# n 9 kmin 5 kmax 5 P 512 b 233 msub 1 j 0 read 4136420 kept 4136420
+9 5 1148627 387249046128
+== b234_s0of1.txt
+# n 9 kmin 5 kmax 5 P 512 b 234 msub 1 j 0 read 3571710 kept 3571710
+9 5 906726 306638884440
+== b235_s0of1.txt
+# n 9 kmin 5 kmax 5 P 512 b 235 msub 1 j 0 read 12948465 kept 12948465
+9 5 3434549 1198675253412
+== b236_s0of1.txt
+# n 9 kmin 5 kmax 5 P 512 b 236 msub 1 j 0 read 4389377 kept 4389377
+9 5 1144781 382486792464
+== b237_s0of1.txt
+# n 9 kmin 5 kmax 5 P 512 b 237 msub 1 j 0 read 4406335 kept 4406335
+9 5 971534 329781343752
+== b238_s0of1.txt
+# n 9 kmin 5 kmax 5 P 512 b 238 msub 1 j 0 read 12662265 kept 12662265
+9 5 2305987 797949393948
+== b239_s0of1.txt
+# n 9 kmin 5 kmax 5 P 512 b 239 msub 1 j 0 read 5609964 kept 5609964
+9 5 2118265 740320755048
+== b240_s0of1.txt
+# n 9 kmin 5 kmax 5 P 512 b 240 msub 1 j 0 read 5628166 kept 5628166
+9 5 1711975 588873045852
+== b241_s0of1.txt
+# n 9 kmin 5 kmax 5 P 512 b 241 msub 1 j 0 read 10418080 kept 10418080
+9 5 2195706 735484760892
+== b242_s0of1.txt
+# n 9 kmin 5 kmax 5 P 512 b 242 msub 1 j 0 read 3387490 kept 3387490
+9 5 865128 293620424832
+== b243_s0of1.txt
+# n 9 kmin 5 kmax 5 P 512 b 243 msub 1 j 0 read 4614783 kept 4614783
+9 5 1204280 412763546538
+== b244_s0of1.txt
+# n 9 kmin 5 kmax 5 P 512 b 244 msub 1 j 0 read 4412297 kept 4412297
+9 5 1409266 486778459356
+== b245_s0of1.txt
+# n 9 kmin 5 kmax 5 P 512 b 245 msub 1 j 0 read 7725450 kept 7725450
+9 5 1739744 589512474180
+== b246_s0of1.txt
+# n 9 kmin 5 kmax 5 P 512 b 246 msub 1 j 0 read 4063562 kept 4063562
+9 5 1092382 374404516164
+== b247_s0of1.txt
+# n 9 kmin 5 kmax 5 P 512 b 247 msub 1 j 0 read 3708487 kept 3708487
+9 5 1220361 419945953644
+== b248_s0of1.txt
+# n 9 kmin 5 kmax 5 P 512 b 248 msub 1 j 0 read 6329938 kept 6329938
+9 5 1598468 546251158692
+== b249_s0of1.txt
+# n 9 kmin 5 kmax 5 P 512 b 249 msub 1 j 0 read 4745804 kept 4745804
+9 5 1341616 457600416336
+== b250_s0of1.txt
+# n 9 kmin 5 kmax 5 P 512 b 250 msub 1 j 0 read 7066692 kept 7066692
+9 5 1644887 553707258300
+== b251_s0of1.txt
+# n 9 kmin 5 kmax 5 P 512 b 251 msub 1 j 0 read 4078087 kept 4078087
+9 5 1311113 444483122328
+== b252_s0of1.txt
+# n 9 kmin 5 kmax 5 P 512 b 252 msub 1 j 0 read 3643838 kept 3643838
+9 5 1053727 359639432964
+== b253_s0of1.txt
+# n 9 kmin 5 kmax 5 P 512 b 253 msub 1 j 0 read 3757191 kept 3757191
+9 5 1006370 346323215700
+== b254_s0of1.txt
+# n 9 kmin 5 kmax 5 P 512 b 254 msub 1 j 0 read 4762683 kept 4762683
+9 5 1819204 623105028000
+== b255_s0of1.txt
+# n 9 kmin 5 kmax 5 P 512 b 255 msub 1 j 0 read 8121941 kept 8121941
+9 5 1274334 432740047740
+== b256_s0of1.txt
+# n 9 kmin 5 kmax 5 P 512 b 256 msub 1 j 0 read 3731153 kept 3731153
+9 5 997287 340427853360
+== b257_s0of1.txt
+# n 9 kmin 5 kmax 5 P 512 b 257 msub 1 j 0 read 9809009 kept 9809009
+9 5 2214504 760604710320
+== b258_s0of1.txt
+# n 9 kmin 5 kmax 5 P 512 b 258 msub 1 j 0 read 5164330 kept 5164330
+9 5 2216175 777240076536
+== b259_s0of1.txt
+# n 9 kmin 5 kmax 5 P 512 b 259 msub 1 j 0 read 5810359 kept 5810359
+9 5 1713603 589760146584
+== b260_s0of1.txt
+# n 9 kmin 5 kmax 5 P 512 b 260 msub 1 j 0 read 6565432 kept 6565432
+9 5 1309494 446879220480
+== b261_s0of1.txt
+# n 9 kmin 5 kmax 5 P 512 b 261 msub 1 j 0 read 4774674 kept 4774674
+9 5 1350373 465878958300
+== b262_s0of1.txt
+# n 9 kmin 5 kmax 5 P 512 b 262 msub 1 j 0 read 3322698 kept 3322698
+9 5 869333 295948812348
+== b263_s0of1.txt
+# n 9 kmin 5 kmax 5 P 512 b 263 msub 1 j 0 read 5072023 kept 5072023
+9 5 991234 329984791920
+== b264_s0of1.txt
+# n 9 kmin 5 kmax 5 P 512 b 264 msub 1 j 0 read 3951228 kept 3951228
+9 5 1224386 418065242364
+== b265_s0of1.txt
+# n 9 kmin 5 kmax 5 P 512 b 265 msub 1 j 0 read 3589445 kept 3589445
+9 5 919431 309180499740
+== b266_s0of1.txt
+# n 9 kmin 5 kmax 5 P 512 b 266 msub 1 j 0 read 4228754 kept 4228754
+9 5 1191414 402791574780
+== b267_s0of1.txt
+# n 9 kmin 5 kmax 5 P 512 b 267 msub 1 j 0 read 5824116 kept 5824116
+9 5 1213436 411017835816
+== b268_s0of1.txt
+# n 9 kmin 5 kmax 5 P 512 b 268 msub 1 j 0 read 4015023 kept 4015023
+9 5 1156697 389331938520
+== b269_s0of1.txt
+# n 9 kmin 5 kmax 5 P 512 b 269 msub 1 j 0 read 6353729 kept 6353729
+9 5 1876868 643092090480
+== b270_s0of1.txt
+# n 9 kmin 5 kmax 5 P 512 b 270 msub 1 j 0 read 18202569 kept 18202569
+9 5 1081582 357542672004
+== b271_s0of1.txt
+# n 9 kmin 5 kmax 5 P 512 b 271 msub 1 j 0 read 5207778 kept 5207778
+9 5 1896632 652363469100
+== b272_s0of1.txt
+# n 9 kmin 5 kmax 5 P 512 b 272 msub 1 j 0 read 7110311 kept 7110311
+9 5 1399714 467440610868
+== b273_s0of1.txt
+# n 9 kmin 5 kmax 5 P 512 b 273 msub 1 j 0 read 4281160 kept 4281160
+9 5 1198752 410320253574
+== b274_s0of1.txt
+# n 9 kmin 5 kmax 5 P 512 b 274 msub 1 j 0 read 15193164 kept 15193164
+9 5 2098428 730036859076
+== b275_s0of1.txt
+# n 9 kmin 5 kmax 5 P 512 b 275 msub 1 j 0 read 3946929 kept 3946929
+9 5 1153468 386009682408
+== b276_s0of1.txt
+# n 9 kmin 5 kmax 5 P 512 b 276 msub 1 j 0 read 4937738 kept 4937738
+9 5 986684 334048744764
+== b277_s0of1.txt
+# n 9 kmin 5 kmax 5 P 512 b 277 msub 1 j 0 read 4440681 kept 4440681
+9 5 1294913 446624488485
+== b278_s0of1.txt
+# n 9 kmin 5 kmax 5 P 512 b 278 msub 1 j 0 read 5001649 kept 5001649
+9 5 1351245 462076634880
+== b279_s0of1.txt
+# n 9 kmin 5 kmax 5 P 512 b 279 msub 1 j 0 read 7748763 kept 7748763
+9 5 2558686 869918317380
+== b280_s0of1.txt
+# n 9 kmin 5 kmax 5 P 512 b 280 msub 1 j 0 read 6470062 kept 6470062
+9 5 1719010 589107906072
+== b281_s0of1.txt
+# n 9 kmin 5 kmax 5 P 512 b 281 msub 1 j 0 read 6655498 kept 6655498
+9 5 1486610 512189541360
+== b282_s0of1.txt
+# n 9 kmin 5 kmax 5 P 512 b 282 msub 1 j 0 read 6164236 kept 6164236
+9 5 1195946 402311791476
+== b283_s0of1.txt
+# n 9 kmin 5 kmax 5 P 512 b 283 msub 1 j 0 read 8473805 kept 8473805
+9 5 1381862 462625343208
+== b284_s0of1.txt
+# n 9 kmin 5 kmax 5 P 512 b 284 msub 1 j 0 read 4878914 kept 4878914
+9 5 1396836 469767211200
+== b285_s0of1.txt
+# n 9 kmin 5 kmax 5 P 512 b 285 msub 1 j 0 read 7403284 kept 7403284
+9 5 1318790 452033346492
+== b286_s0of1.txt
+# n 9 kmin 5 kmax 5 P 512 b 286 msub 1 j 0 read 32671425 kept 32671425
+9 5 1865768 624566340657
+== b287_s0of1.txt
+# n 9 kmin 5 kmax 5 P 512 b 287 msub 1 j 0 read 5579659 kept 5579659
+9 5 1904743 647368528464
+== b288_s0of1.txt
+# n 9 kmin 5 kmax 5 P 512 b 288 msub 1 j 0 read 3266232 kept 3266232
+9 5 879189 299456040240
+== b289_s0of1.txt
+# n 9 kmin 5 kmax 5 P 512 b 289 msub 1 j 0 read 8625539 kept 8625539
+9 5 2018985 687068292456
+== b290_s0of1.txt
+# n 9 kmin 5 kmax 5 P 512 b 290 msub 1 j 0 read 3761192 kept 3761192
+9 5 1133870 386277802848
+== b291_s0of1.txt
+# n 9 kmin 5 kmax 5 P 512 b 291 msub 1 j 0 read 3278058 kept 3278058
+9 5 1000956 346929170616
+== b292_s0of1.txt
+# n 9 kmin 5 kmax 5 P 512 b 292 msub 1 j 0 read 3438293 kept 3438293
+9 5 830380 281057992740
+== b293_s0of1.txt
+# n 9 kmin 5 kmax 5 P 512 b 293 msub 1 j 0 read 4553462 kept 4553462
+9 5 927887 310159323432
+== b294_s0of1.txt
+# n 9 kmin 5 kmax 5 P 512 b 294 msub 1 j 0 read 5547996 kept 5547996
+9 5 1282578 428957214336
+== b295_s0of1.txt
+# n 9 kmin 5 kmax 5 P 512 b 295 msub 1 j 0 read 5836783 kept 5836783
+9 5 1199532 406542216024
+== b296_s0of1.txt
+# n 9 kmin 5 kmax 5 P 512 b 296 msub 1 j 0 read 3719133 kept 3719133
+9 5 993510 335978399610
+== b297_s0of1.txt
+# n 9 kmin 5 kmax 5 P 512 b 297 msub 1 j 0 read 8039642 kept 8039642
+9 5 3602788 1176178065552
+== b298_s0of1.txt
+# n 9 kmin 5 kmax 5 P 512 b 298 msub 1 j 0 read 7385152 kept 7385152
+9 5 1718736 592929102402
+== b299_s0of1.txt
+# n 9 kmin 5 kmax 5 P 512 b 299 msub 1 j 0 read 5084706 kept 5084706
+9 5 1485168 504455517720
+== b300_s0of1.txt
+# n 9 kmin 5 kmax 5 P 512 b 300 msub 1 j 0 read 4516632 kept 4516632
+9 5 977285 334506808944
+== b301_s0of1.txt
+# n 9 kmin 5 kmax 5 P 512 b 301 msub 1 j 0 read 7900876 kept 7900876
+9 5 1580704 535828375404
+== b302_s0of1.txt
+# n 9 kmin 5 kmax 5 P 512 b 302 msub 1 j 0 read 7661101 kept 7661101
+9 5 1505728 510299895420
+== b303_s0of1.txt
+# n 9 kmin 5 kmax 5 P 512 b 303 msub 1 j 0 read 25460341 kept 25460341
+9 5 4191038 1413978749820
+== b304_s0of1.txt
+# n 9 kmin 5 kmax 5 P 512 b 304 msub 1 j 0 read 6700502 kept 6700502
+9 5 1622767 546668090892
+== b305_s0of1.txt
+# n 9 kmin 5 kmax 5 P 512 b 305 msub 1 j 0 read 5693745 kept 5693745
+9 5 1461055 499319379216
+== b306_s0of1.txt
+# n 9 kmin 5 kmax 5 P 512 b 306 msub 1 j 0 read 3417720 kept 3417720
+9 5 886830 301355156844
+== b307_s0of1.txt
+# n 9 kmin 5 kmax 5 P 512 b 307 msub 1 j 0 read 7379690 kept 7379690
+9 5 1730954 590582016360
+== b308_s0of1.txt
+# n 9 kmin 5 kmax 5 P 512 b 308 msub 1 j 0 read 10811273 kept 10811273
+9 5 2485682 834235628940
+== b309_s0of1.txt
+# n 9 kmin 5 kmax 5 P 512 b 309 msub 1 j 0 read 3724004 kept 3724004
+9 5 882181 297474096780
+== b310_s0of1.txt
+# n 9 kmin 5 kmax 5 P 512 b 310 msub 1 j 0 read 4188196 kept 4188196
+9 5 1048581 356658902964
+== b311_s0of1.txt
+# n 9 kmin 5 kmax 5 P 512 b 311 msub 1 j 0 read 7529554 kept 7529554
+9 5 2341660 811014920100
+== b312_s0of1.txt
+# n 9 kmin 5 kmax 5 P 512 b 312 msub 1 j 0 read 6598909 kept 6598909
+9 5 1399044 477927606744
+== b313_s0of1.txt
+# n 9 kmin 5 kmax 5 P 512 b 313 msub 1 j 0 read 5144879 kept 5144879
+9 5 1202422 409252710888
+== b314_s0of1.txt
+# n 9 kmin 5 kmax 5 P 512 b 314 msub 1 j 0 read 3089459 kept 3089459
+9 5 785808 265210007580
+== b315_s0of1.txt
+# n 9 kmin 5 kmax 5 P 512 b 315 msub 1 j 0 read 5166018 kept 5166018
+9 5 1194753 408819634146
+== b316_s0of1.txt
+# n 9 kmin 5 kmax 5 P 512 b 316 msub 1 j 0 read 6616265 kept 6616265
+9 5 1150603 388235397564
+== b317_s0of1.txt
+# n 9 kmin 5 kmax 5 P 512 b 317 msub 1 j 0 read 7398422 kept 7398422
+9 5 1521178 524141285220
+== b318_s0of1.txt
+# n 9 kmin 5 kmax 5 P 512 b 318 msub 1 j 0 read 4368869 kept 4368869
+9 5 1215294 413871115140
+== b319_s0of1.txt
+# n 9 kmin 5 kmax 5 P 512 b 319 msub 1 j 0 read 4092191 kept 4092191
+9 5 1305354 451256839740
+== b320_s0of1.txt
+# n 9 kmin 5 kmax 5 P 512 b 320 msub 1 j 0 read 8300537 kept 8300537
+9 5 1579326 536733170064
+== b321_s0of1.txt
+# n 9 kmin 5 kmax 5 P 512 b 321 msub 1 j 0 read 5217760 kept 5217760
+9 5 1664409 558479332656
+== b322_s0of1.txt
+# n 9 kmin 5 kmax 5 P 512 b 322 msub 1 j 0 read 4889967 kept 4889967
+9 5 1218050 409952462976
+== b323_s0of1.txt
+# n 9 kmin 5 kmax 5 P 512 b 323 msub 1 j 0 read 12799210 kept 12799210
+9 5 4036524 1416395824200
+== b324_s0of1.txt
+# n 9 kmin 5 kmax 5 P 512 b 324 msub 1 j 0 read 4667242 kept 4667242
+9 5 1235706 427186788840
+== b325_s0of1.txt
+# n 9 kmin 5 kmax 5 P 512 b 325 msub 1 j 0 read 3931255 kept 3931255
+9 5 1356132 470051864100
+== b326_s0of1.txt
+# n 9 kmin 5 kmax 5 P 512 b 326 msub 1 j 0 read 3982579 kept 3982579
+9 5 995097 331522675848
+== b327_s0of1.txt
+# n 9 kmin 5 kmax 5 P 512 b 327 msub 1 j 0 read 6097009 kept 6097009
+9 5 1452956 503514635652
+== b328_s0of1.txt
+# n 9 kmin 5 kmax 5 P 512 b 328 msub 1 j 0 read 5716275 kept 5716275
+9 5 2670782 933019439688
+== b329_s0of1.txt
+# n 9 kmin 5 kmax 5 P 512 b 329 msub 1 j 0 read 4529455 kept 4529455
+9 5 1648788 569321887716
+== b330_s0of1.txt
+# n 9 kmin 5 kmax 5 P 512 b 330 msub 1 j 0 read 4801389 kept 4801389
+9 5 1236295 417766460580
+== b331_s0of1.txt
+# n 9 kmin 5 kmax 5 P 512 b 331 msub 1 j 0 read 5109114 kept 5109114
+9 5 1398315 482320019160
+== b332_s0of1.txt
+# n 9 kmin 5 kmax 5 P 512 b 332 msub 1 j 0 read 6315979 kept 6315979
+9 5 1134143 389099508084
+== b333_s0of1.txt
+# n 9 kmin 5 kmax 5 P 512 b 333 msub 1 j 0 read 7685519 kept 7685519
+9 5 1359439 460376420448
+== b334_s0of1.txt
+# n 9 kmin 5 kmax 5 P 512 b 334 msub 1 j 0 read 4062168 kept 4062168
+9 5 1102660 376122149676
+== b335_s0of1.txt
+# n 9 kmin 5 kmax 5 P 512 b 335 msub 1 j 0 read 7911241 kept 7911241
+9 5 1614532 554761852092
+== b336_s0of1.txt
+# n 9 kmin 5 kmax 5 P 512 b 336 msub 1 j 0 read 4745552 kept 4745552
+9 5 1310662 450754889004
+== b337_s0of1.txt
+# n 9 kmin 5 kmax 5 P 512 b 337 msub 1 j 0 read 5883123 kept 5883123
+9 5 1690011 579802014162
+== b338_s0of1.txt
+# n 9 kmin 5 kmax 5 P 512 b 338 msub 1 j 0 read 5813699 kept 5813699
+9 5 1341823 455243229000
+== b339_s0of1.txt
+# n 9 kmin 5 kmax 5 P 512 b 339 msub 1 j 0 read 7929851 kept 7929851
+9 5 1601837 543426016644
+== b340_s0of1.txt
+# n 9 kmin 5 kmax 5 P 512 b 340 msub 1 j 0 read 4097820 kept 4097820
+9 5 1080800 361096936704
+== b341_s0of1.txt
+# n 9 kmin 5 kmax 5 P 512 b 341 msub 1 j 0 read 7836302 kept 7836302
+9 5 2006602 654817866696
+== b342_s0of1.txt
+# n 9 kmin 5 kmax 5 P 512 b 342 msub 1 j 0 read 5010944 kept 5010944
+9 5 1107461 377118679140
+== b343_s0of1.txt
+# n 9 kmin 5 kmax 5 P 512 b 343 msub 1 j 0 read 6439640 kept 6439640
+9 5 1413203 479286156384
+== b344_s0of1.txt
+# n 9 kmin 5 kmax 5 P 512 b 344 msub 1 j 0 read 4493657 kept 4493657
+9 5 1215109 417124224720
+== b345_s0of1.txt
+# n 9 kmin 5 kmax 5 P 512 b 345 msub 1 j 0 read 10316633 kept 10316633
+9 5 3742679 1301761307952
+== b346_s0of1.txt
+# n 9 kmin 5 kmax 5 P 512 b 346 msub 1 j 0 read 4437703 kept 4437703
+9 5 1353026 453532687272
+== b347_s0of1.txt
+# n 9 kmin 5 kmax 5 P 512 b 347 msub 1 j 0 read 9201355 kept 9201355
+9 5 2712309 927371583684
+== b348_s0of1.txt
+# n 9 kmin 5 kmax 5 P 512 b 348 msub 1 j 0 read 5824768 kept 5824768
+9 5 1938020 661713592890
+== b349_s0of1.txt
+# n 9 kmin 5 kmax 5 P 512 b 349 msub 1 j 0 read 4331961 kept 4331961
+9 5 960033 322809975180
+== b350_s0of1.txt
+# n 9 kmin 5 kmax 5 P 512 b 350 msub 1 j 0 read 4789400 kept 4789400
+9 5 1570792 536922150912
+== b351_s0of1.txt
+# n 9 kmin 5 kmax 5 P 512 b 351 msub 1 j 0 read 4041643 kept 4041643
+9 5 1167744 385532235900
+== b352_s0of1.txt
+# n 9 kmin 5 kmax 5 P 512 b 352 msub 1 j 0 read 9031261 kept 9031261
+9 5 1990560 691808392296
+== b353_s0of1.txt
+# n 9 kmin 5 kmax 5 P 512 b 353 msub 1 j 0 read 23065105 kept 23065105
+9 5 3156160 1106186600610
+== b354_s0of1.txt
+# n 9 kmin 5 kmax 5 P 512 b 354 msub 1 j 0 read 4398445 kept 4398445
+9 5 1139289 389173698900
+== b355_s0of1.txt
+# n 9 kmin 5 kmax 5 P 512 b 355 msub 1 j 0 read 3651470 kept 3651470
+9 5 1367267 468476653680
+== b356_s0of1.txt
+# n 9 kmin 5 kmax 5 P 512 b 356 msub 1 j 0 read 10076467 kept 10076467
+9 5 2934976 1009761265800
+== b357_s0of1.txt
+# n 9 kmin 5 kmax 5 P 512 b 357 msub 1 j 0 read 3622803 kept 3622803
+9 5 860539 290014606980
+== b358_s0of1.txt
+# n 9 kmin 5 kmax 5 P 512 b 358 msub 1 j 0 read 10289903 kept 10289903
+9 5 2601856 885279852072
+== b359_s0of1.txt
+# n 9 kmin 5 kmax 5 P 512 b 359 msub 1 j 0 read 9118849 kept 9118849
+9 5 1844188 625857400980
+== b360_s0of1.txt
+# n 9 kmin 5 kmax 5 P 512 b 360 msub 1 j 0 read 4868055 kept 4868055
+9 5 1371370 467101955196
+== b361_s0of1.txt
+# n 9 kmin 5 kmax 5 P 512 b 361 msub 1 j 0 read 5533755 kept 5533755
+9 5 1338546 459847481184
+== b362_s0of1.txt
+# n 9 kmin 5 kmax 5 P 512 b 362 msub 1 j 0 read 4676108 kept 4676108
+9 5 934530 313391139768
+== b363_s0of1.txt
+# n 9 kmin 5 kmax 5 P 512 b 363 msub 1 j 0 read 9578593 kept 9578593
+9 5 2462343 841012304895
+== b364_s0of1.txt
+# n 9 kmin 5 kmax 5 P 512 b 364 msub 1 j 0 read 5822378 kept 5822378
+9 5 1739383 603986291244
+== b365_s0of8.txt
+# n 9 kmin 5 kmax 5 P 512 b 365 msub 8 j 0 read 33929481 kept 4236672
+9 5 1243566 420634510380
+== b365_s1of8.txt
+# n 9 kmin 5 kmax 5 P 512 b 365 msub 8 j 1 read 33929481 kept 4254995
+9 5 1245241 421242196284
+== b365_s2of8.txt
+# n 9 kmin 5 kmax 5 P 512 b 365 msub 8 j 2 read 33929481 kept 4228291
+9 5 1243650 420815263176
+== b365_s3of8.txt
+# n 9 kmin 5 kmax 5 P 512 b 365 msub 8 j 3 read 33929481 kept 4231199
+9 5 1243970 420825723192
+== b365_s4of8.txt
+# n 9 kmin 5 kmax 5 P 512 b 365 msub 8 j 4 read 33929481 kept 4247078
+9 5 1244073 420843651480
+== b365_s5of8.txt
+# n 9 kmin 5 kmax 5 P 512 b 365 msub 8 j 5 read 33929481 kept 4231230
+9 5 1243883 420662875752
+== b365_s6of8.txt
+# n 9 kmin 5 kmax 5 P 512 b 365 msub 8 j 6 read 33929481 kept 4253773
+9 5 1245649 421247209320
+== b365_s7of8.txt
+# n 9 kmin 5 kmax 5 P 512 b 365 msub 8 j 7 read 33929481 kept 4246243
+9 5 1243348 420503077512
+== b366_s0of1.txt
+# n 9 kmin 5 kmax 5 P 512 b 366 msub 1 j 0 read 4894549 kept 4894549
+9 5 1226474 421418546640
+== b367_s0of1.txt
+# n 9 kmin 5 kmax 5 P 512 b 367 msub 1 j 0 read 3897469 kept 3897469
+9 5 914350 314699281344
+== b368_s0of1.txt
+# n 9 kmin 5 kmax 5 P 512 b 368 msub 1 j 0 read 5482280 kept 5482280
+9 5 1509871 517364985942
+== b369_s0of1.txt
+# n 9 kmin 5 kmax 5 P 512 b 369 msub 1 j 0 read 24371541 kept 24371541
+9 5 8563096 2994210807336
+== b370_s0of1.txt
+# n 9 kmin 5 kmax 5 P 512 b 370 msub 1 j 0 read 4494239 kept 4494239
+9 5 1487606 508813094160
+== b371_s0of1.txt
+# n 9 kmin 5 kmax 5 P 512 b 371 msub 1 j 0 read 3874337 kept 3874337
+9 5 931726 310117954104
+== b372_s0of1.txt
+# n 9 kmin 5 kmax 5 P 512 b 372 msub 1 j 0 read 3923280 kept 3923280
+9 5 1024219 349976031588
+== b373_s0of1.txt
+# n 9 kmin 5 kmax 5 P 512 b 373 msub 1 j 0 read 4358136 kept 4358136
+9 5 1058742 362712965832
+== b374_s0of1.txt
+# n 9 kmin 5 kmax 5 P 512 b 374 msub 1 j 0 read 5270729 kept 5270729
+9 5 1745211 600518988846
+== b375_s0of1.txt
+# n 9 kmin 5 kmax 5 P 512 b 375 msub 1 j 0 read 3284774 kept 3284774
+9 5 930170 316124442144
+== b376_s0of1.txt
+# n 9 kmin 5 kmax 5 P 512 b 376 msub 1 j 0 read 3574193 kept 3574193
+9 5 1042255 356340552120
+== b377_s0of1.txt
+# n 9 kmin 5 kmax 5 P 512 b 377 msub 1 j 0 read 6048682 kept 6048682
+9 5 1490134 506159316180
+== b378_s0of1.txt
+# n 9 kmin 5 kmax 5 P 512 b 378 msub 1 j 0 read 10555644 kept 10555644
+9 5 3032033 1009592095680
+== b379_s0of1.txt
+# n 9 kmin 5 kmax 5 P 512 b 379 msub 1 j 0 read 5279236 kept 5279236
+9 5 1695236 575330980140
+== b380_s0of1.txt
+# n 9 kmin 5 kmax 5 P 512 b 380 msub 1 j 0 read 7761879 kept 7761879
+9 5 2150962 728326504080
+== b381_s0of1.txt
+# n 9 kmin 5 kmax 5 P 512 b 381 msub 1 j 0 read 4169313 kept 4169313
+9 5 1027151 350796079368
+== b382_s0of1.txt
+# n 9 kmin 5 kmax 5 P 512 b 382 msub 1 j 0 read 4159070 kept 4159070
+9 5 1044777 349441118460
+== b383_s0of1.txt
+# n 9 kmin 5 kmax 5 P 512 b 383 msub 1 j 0 read 5348359 kept 5348359
+9 5 1227690 416618657280
+== b384_s0of1.txt
+# n 9 kmin 5 kmax 5 P 512 b 384 msub 1 j 0 read 8412412 kept 8412412
+9 5 2122561 739508095116
+== b385_s0of1.txt
+# n 9 kmin 5 kmax 5 P 512 b 385 msub 1 j 0 read 7263343 kept 7263343
+9 5 2028852 681095474388
+== b386_s0of1.txt
+# n 9 kmin 5 kmax 5 P 512 b 386 msub 1 j 0 read 3622882 kept 3622882
+9 5 827705 280646949240
+== b387_s0of1.txt
+# n 9 kmin 5 kmax 5 P 512 b 387 msub 1 j 0 read 8031063 kept 8031063
+9 5 1777789 616237431264
+== b388_s0of1.txt
+# n 9 kmin 5 kmax 5 P 512 b 388 msub 1 j 0 read 5029438 kept 5029438
+9 5 1177176 406684817280
+== b389_s0of1.txt
+# n 9 kmin 5 kmax 5 P 512 b 389 msub 1 j 0 read 6351840 kept 6351840
+9 5 1218514 417239187120
+== b390_s0of1.txt
+# n 9 kmin 5 kmax 5 P 512 b 390 msub 1 j 0 read 3258325 kept 3258325
+9 5 964345 324158522310
+== b391_s0of1.txt
+# n 9 kmin 5 kmax 5 P 512 b 391 msub 1 j 0 read 4133749 kept 4133749
+9 5 1086273 374624277804
+== b392_s0of1.txt
+# n 9 kmin 5 kmax 5 P 512 b 392 msub 1 j 0 read 4523829 kept 4523829
+9 5 1315015 453331964610
+== b393_s0of1.txt
+# n 9 kmin 5 kmax 5 P 512 b 393 msub 1 j 0 read 3570344 kept 3570344
+9 5 996773 341714266110
+== b394_s0of1.txt
+# n 9 kmin 5 kmax 5 P 512 b 394 msub 1 j 0 read 9014276 kept 9014276
+9 5 1695273 571194746640
+== b395_s0of1.txt
+# n 9 kmin 5 kmax 5 P 512 b 395 msub 1 j 0 read 6649708 kept 6649708
+9 5 1310469 433326603024
+== b396_s0of1.txt
+# n 9 kmin 5 kmax 5 P 512 b 396 msub 1 j 0 read 13789914 kept 13789914
+9 5 2881063 1008079059456
+== b397_s0of1.txt
+# n 9 kmin 5 kmax 5 P 512 b 397 msub 1 j 0 read 4988702 kept 4988702
+9 5 1500851 519901247880
+== b398_s0of1.txt
+# n 9 kmin 5 kmax 5 P 512 b 398 msub 1 j 0 read 13187426 kept 13187426
+9 5 2436792 827524327644
+== b399_s0of1.txt
+# n 9 kmin 5 kmax 5 P 512 b 399 msub 1 j 0 read 6881053 kept 6881053
+9 5 1997555 690436436760
+== b400_s0of1.txt
+# n 9 kmin 5 kmax 5 P 512 b 400 msub 1 j 0 read 4996202 kept 4996202
+9 5 1359501 463153991580
+== b401_s0of1.txt
+# n 9 kmin 5 kmax 5 P 512 b 401 msub 1 j 0 read 5776761 kept 5776761
+9 5 1156691 392380328466
+== b402_s0of1.txt
+# n 9 kmin 5 kmax 5 P 512 b 402 msub 1 j 0 read 5186104 kept 5186104
+9 5 1544267 527898362292
+== b403_s0of1.txt
+# n 9 kmin 5 kmax 5 P 512 b 403 msub 1 j 0 read 4029455 kept 4029455
+9 5 932410 315154660212
+== b404_s0of1.txt
+# n 9 kmin 5 kmax 5 P 512 b 404 msub 1 j 0 read 5936200 kept 5936200
+9 5 1585204 550464150600
+== b405_s0of1.txt
+# n 9 kmin 5 kmax 5 P 512 b 405 msub 1 j 0 read 5073512 kept 5073512
+9 5 1210448 415053808092
+== b406_s0of1.txt
+# n 9 kmin 5 kmax 5 P 512 b 406 msub 1 j 0 read 4084761 kept 4084761
+9 5 1047289 354984243768
+== b407_s0of1.txt
+# n 9 kmin 5 kmax 5 P 512 b 407 msub 1 j 0 read 7136813 kept 7136813
+9 5 1738221 597726372222
+== b408_s0of1.txt
+# n 9 kmin 5 kmax 5 P 512 b 408 msub 1 j 0 read 5613643 kept 5613643
+9 5 1774218 602336473704
+== b409_s0of1.txt
+# n 9 kmin 5 kmax 5 P 512 b 409 msub 1 j 0 read 3404694 kept 3404694
+9 5 931039 314944227108
+== b410_s0of1.txt
+# n 9 kmin 5 kmax 5 P 512 b 410 msub 1 j 0 read 6036022 kept 6036022
+9 5 1009301 338772104748
+== b411_s0of1.txt
+# n 9 kmin 5 kmax 5 P 512 b 411 msub 1 j 0 read 11524131 kept 11524131
+9 5 1807371 599100012252
+== b412_s0of1.txt
+# n 9 kmin 5 kmax 5 P 512 b 412 msub 1 j 0 read 2505100 kept 2505100
+9 5 665684 222033287196
+== b413_s0of1.txt
+# n 9 kmin 5 kmax 5 P 512 b 413 msub 1 j 0 read 3655993 kept 3655993
+9 5 1334221 459631314576
+== b414_s0of1.txt
+# n 9 kmin 5 kmax 5 P 512 b 414 msub 1 j 0 read 3814698 kept 3814698
+9 5 1040365 351622509084
+== b415_s0of1.txt
+# n 9 kmin 5 kmax 5 P 512 b 415 msub 1 j 0 read 5491756 kept 5491756
+9 5 1530472 509150210940
+== b416_s0of1.txt
+# n 9 kmin 5 kmax 5 P 512 b 416 msub 1 j 0 read 4077400 kept 4077400
+9 5 869065 291432307320
+== b417_s0of1.txt
+# n 9 kmin 5 kmax 5 P 512 b 417 msub 1 j 0 read 5940313 kept 5940313
+9 5 1386300 471692350836
+== b418_s0of1.txt
+# n 9 kmin 5 kmax 5 P 512 b 418 msub 1 j 0 read 5876245 kept 5876245
+9 5 1590495 540420235740
+== b419_s0of1.txt
+# n 9 kmin 5 kmax 5 P 512 b 419 msub 1 j 0 read 5553359 kept 5553359
+9 5 1351963 453033372204
+== b420_s0of1.txt
+# n 9 kmin 5 kmax 5 P 512 b 420 msub 1 j 0 read 6697517 kept 6697517
+9 5 2401707 832624124220
+== b421_s0of1.txt
+# n 9 kmin 5 kmax 5 P 512 b 421 msub 1 j 0 read 7050136 kept 7050136
+9 5 1380069 472379405400
+== b422_s0of1.txt
+# n 9 kmin 5 kmax 5 P 512 b 422 msub 1 j 0 read 3999404 kept 3999404
+9 5 1028233 348166670544
+== b423_s0of1.txt
+# n 9 kmin 5 kmax 5 P 512 b 423 msub 1 j 0 read 4098218 kept 4098218
+9 5 1366086 464979106620
+== b424_s0of1.txt
+# n 9 kmin 5 kmax 5 P 512 b 424 msub 1 j 0 read 3934221 kept 3934221
+9 5 1198949 410473110096
+== b425_s0of1.txt
+# n 9 kmin 5 kmax 5 P 512 b 425 msub 1 j 0 read 4242137 kept 4242137
+9 5 944411 315441496440
+== b426_s0of1.txt
+# n 9 kmin 5 kmax 5 P 512 b 426 msub 1 j 0 read 6439699 kept 6439699
+9 5 2054216 709689823164
+== b427_s0of1.txt
+# n 9 kmin 5 kmax 5 P 512 b 427 msub 1 j 0 read 7089348 kept 7089348
+9 5 2260360 771177402324
+== b428_s0of1.txt
+# n 9 kmin 5 kmax 5 P 512 b 428 msub 1 j 0 read 6042424 kept 6042424
+9 5 1264958 420520428981
+== b429_s0of1.txt
+# n 9 kmin 5 kmax 5 P 512 b 429 msub 1 j 0 read 4851268 kept 4851268
+9 5 969333 331952174568
+== b430_s0of1.txt
+# n 9 kmin 5 kmax 5 P 512 b 430 msub 1 j 0 read 5587249 kept 5587249
+9 5 1148318 389059864200
+== b431_s0of1.txt
+# n 9 kmin 5 kmax 5 P 512 b 431 msub 1 j 0 read 3384848 kept 3384848
+9 5 978031 333508791924
+== b432_s0of1.txt
+# n 9 kmin 5 kmax 5 P 512 b 432 msub 1 j 0 read 4222072 kept 4222072
+9 5 1118863 382679197740
+== b433_s0of1.txt
+# n 9 kmin 5 kmax 5 P 512 b 433 msub 1 j 0 read 4483008 kept 4483008
+9 5 965260 327797347059
+== b434_s0of1.txt
+# n 9 kmin 5 kmax 5 P 512 b 434 msub 1 j 0 read 4126651 kept 4126651
+9 5 1142036 386388040374
+== b435_s0of1.txt
+# n 9 kmin 5 kmax 5 P 512 b 435 msub 1 j 0 read 7709081 kept 7709081
+9 5 999842 338362051104
+== b436_s0of1.txt
+# n 9 kmin 5 kmax 5 P 512 b 436 msub 1 j 0 read 13685230 kept 13685230
+9 5 2875999 993781456668
+== b437_s0of1.txt
+# n 9 kmin 5 kmax 5 P 512 b 437 msub 1 j 0 read 12695051 kept 12695051
+9 5 3022449 1052022887370
+== b438_s0of1.txt
+# n 9 kmin 5 kmax 5 P 512 b 438 msub 1 j 0 read 5024744 kept 5024744
+9 5 1333547 460588579920
+== b439_s0of1.txt
+# n 9 kmin 5 kmax 5 P 512 b 439 msub 1 j 0 read 4742181 kept 4742181
+9 5 1735885 606449102616
+== b440_s0of1.txt
+# n 9 kmin 5 kmax 5 P 512 b 440 msub 1 j 0 read 6759506 kept 6759506
+9 5 1682077 560671657812
+== b441_s0of1.txt
+# n 9 kmin 5 kmax 5 P 512 b 441 msub 1 j 0 read 5558457 kept 5558457
+9 5 1672739 578265255414
+== b442_s0of1.txt
+# n 9 kmin 5 kmax 5 P 512 b 442 msub 1 j 0 read 11910900 kept 11910900
+9 5 2775169 902061543600
+== b443_s0of1.txt
+# n 9 kmin 5 kmax 5 P 512 b 443 msub 1 j 0 read 5721853 kept 5721853
+9 5 1683335 567904988826
+== b444_s0of1.txt
+# n 9 kmin 5 kmax 5 P 512 b 444 msub 1 j 0 read 7062541 kept 7062541
+9 5 2112230 726611293044
+== b445_s0of1.txt
+# n 9 kmin 5 kmax 5 P 512 b 445 msub 1 j 0 read 4399203 kept 4399203
+9 5 1505441 521095108464
+== b446_s0of1.txt
+# n 9 kmin 5 kmax 5 P 512 b 446 msub 1 j 0 read 4483607 kept 4483607
+9 5 1222108 418059051984
+== b447_s0of1.txt
+# n 9 kmin 5 kmax 5 P 512 b 447 msub 1 j 0 read 11521846 kept 11521846
+9 5 2349830 806813121240
+== b448_s0of1.txt
+# n 9 kmin 5 kmax 5 P 512 b 448 msub 1 j 0 read 10385507 kept 10385507
+9 5 1417233 479836540764
+== b449_s0of1.txt
+# n 9 kmin 5 kmax 5 P 512 b 449 msub 1 j 0 read 5354049 kept 5354049
+9 5 1332218 458299220400
+== b450_s0of1.txt
+# n 9 kmin 5 kmax 5 P 512 b 450 msub 1 j 0 read 5784962 kept 5784962
+9 5 1788056 624490676460
+== b451_s0of1.txt
+# n 9 kmin 5 kmax 5 P 512 b 451 msub 1 j 0 read 4891269 kept 4891269
+9 5 1070111 363561387840
+== b452_s0of1.txt
+# n 9 kmin 5 kmax 5 P 512 b 452 msub 1 j 0 read 3460293 kept 3460293
+9 5 832697 284038836228
+== b453_s0of1.txt
+# n 9 kmin 5 kmax 5 P 512 b 453 msub 1 j 0 read 8408308 kept 8408308
+9 5 2400954 827980606404
+== b454_s0of1.txt
+# n 9 kmin 5 kmax 5 P 512 b 454 msub 1 j 0 read 6647589 kept 6647589
+9 5 1383682 472241374920
+== b455_s0of1.txt
+# n 9 kmin 5 kmax 5 P 512 b 455 msub 1 j 0 read 28303918 kept 28303918
+9 5 1485978 481404994267
+== b456_s0of1.txt
+# n 9 kmin 5 kmax 5 P 512 b 456 msub 1 j 0 read 8271605 kept 8271605
+9 5 1546222 529487583660
+== b457_s0of1.txt
+# n 9 kmin 5 kmax 5 P 512 b 457 msub 1 j 0 read 3719353 kept 3719353
+9 5 1094919 371542200120
+== b458_s0of1.txt
+# n 9 kmin 5 kmax 5 P 512 b 458 msub 1 j 0 read 7954483 kept 7954483
+9 5 1802699 616917962304
+== b459_s0of1.txt
+# n 9 kmin 5 kmax 5 P 512 b 459 msub 1 j 0 read 9573721 kept 9573721
+9 5 2925071 1015779213036
+== b460_s0of1.txt
+# n 9 kmin 5 kmax 5 P 512 b 460 msub 1 j 0 read 12871447 kept 12871447
+9 5 2453471 847885123092
+== b461_s0of1.txt
+# n 9 kmin 5 kmax 5 P 512 b 461 msub 1 j 0 read 7615680 kept 7615680
+9 5 1224867 417485953836
+== b462_s0of1.txt
+# n 9 kmin 5 kmax 5 P 512 b 462 msub 1 j 0 read 6887772 kept 6887772
+9 5 1893109 655462228932
+== b463_s0of1.txt
+# n 9 kmin 5 kmax 5 P 512 b 463 msub 1 j 0 read 5788809 kept 5788809
+9 5 1604236 552406416912
+== b464_s0of1.txt
+# n 9 kmin 5 kmax 5 P 512 b 464 msub 1 j 0 read 3292956 kept 3292956
+9 5 908490 307637838144
+== b465_s0of1.txt
+# n 9 kmin 5 kmax 5 P 512 b 465 msub 1 j 0 read 4480670 kept 4480670
+9 5 1579854 536768511048
+== b466_s0of1.txt
+# n 9 kmin 5 kmax 5 P 512 b 466 msub 1 j 0 read 11077504 kept 11077504
+9 5 2990956 1021767560100
+== b467_s0of1.txt
+# n 9 kmin 5 kmax 5 P 512 b 467 msub 1 j 0 read 4733004 kept 4733004
+9 5 883579 300660272640
+== b468_s0of1.txt
+# n 9 kmin 5 kmax 5 P 512 b 468 msub 1 j 0 read 5966888 kept 5966888
+9 5 1558575 536657791824
+== b469_s0of1.txt
+# n 9 kmin 5 kmax 5 P 512 b 469 msub 1 j 0 read 8341464 kept 8341464
+9 5 2123773 738306186912
+== b470_s0of1.txt
+# n 9 kmin 5 kmax 5 P 512 b 470 msub 1 j 0 read 4257618 kept 4257618
+9 5 1313388 448088574276
+== b471_s0of1.txt
+# n 9 kmin 5 kmax 5 P 512 b 471 msub 1 j 0 read 5849552 kept 5849552
+9 5 1228136 410712602328
+== b472_s0of1.txt
+# n 9 kmin 5 kmax 5 P 512 b 472 msub 1 j 0 read 4519410 kept 4519410
+9 5 1014593 348849638928
+== b473_s0of1.txt
+# n 9 kmin 5 kmax 5 P 512 b 473 msub 1 j 0 read 4254228 kept 4254228
+9 5 1257623 432227357100
+== b474_s0of1.txt
+# n 9 kmin 5 kmax 5 P 512 b 474 msub 1 j 0 read 20587051 kept 20587051
+9 5 1776201 595087169040
+== b475_s0of1.txt
+# n 9 kmin 5 kmax 5 P 512 b 475 msub 1 j 0 read 12877977 kept 12877977
+9 5 1399708 474733086660
+== b476_s0of1.txt
+# n 9 kmin 5 kmax 5 P 512 b 476 msub 1 j 0 read 5985871 kept 5985871
+9 5 1205505 404960895360
+== b477_s0of1.txt
+# n 9 kmin 5 kmax 5 P 512 b 477 msub 1 j 0 read 6079349 kept 6079349
+9 5 1358880 466588410624
+== b478_s0of1.txt
+# n 9 kmin 5 kmax 5 P 512 b 478 msub 1 j 0 read 3962553 kept 3962553
+9 5 1016463 343790572860
+== b479_s0of1.txt
+# n 9 kmin 5 kmax 5 P 512 b 479 msub 1 j 0 read 4426657 kept 4426657
+9 5 1471058 496393422588
+== b480_s0of1.txt
+# n 9 kmin 5 kmax 5 P 512 b 480 msub 1 j 0 read 3556567 kept 3556567
+9 5 972998 331539943140
+== b481_s0of1.txt
+# n 9 kmin 5 kmax 5 P 512 b 481 msub 1 j 0 read 9314630 kept 9314630
+9 5 1826797 623076140484
+== b482_s0of1.txt
+# n 9 kmin 5 kmax 5 P 512 b 482 msub 1 j 0 read 4031827 kept 4031827
+9 5 1027416 348447504888
+== b483_s0of1.txt
+# n 9 kmin 5 kmax 5 P 512 b 483 msub 1 j 0 read 4316273 kept 4316273
+9 5 1376942 477731046492
+== b484_s0of1.txt
+# n 9 kmin 5 kmax 5 P 512 b 484 msub 1 j 0 read 4220682 kept 4220682
+9 5 1057575 357697623528
+== b485_s0of1.txt
+# n 9 kmin 5 kmax 5 P 512 b 485 msub 1 j 0 read 4316607 kept 4316607
+9 5 1182242 405496922040
+== b486_s0of1.txt
+# n 9 kmin 5 kmax 5 P 512 b 486 msub 1 j 0 read 5406053 kept 5406053
+9 5 1332342 448305397848
+== b487_s0of1.txt
+# n 9 kmin 5 kmax 5 P 512 b 487 msub 1 j 0 read 6487858 kept 6487858
+9 5 1279378 431440353918
+== b488_s0of1.txt
+# n 9 kmin 5 kmax 5 P 512 b 488 msub 1 j 0 read 4430064 kept 4430064
+9 5 1510926 520520829192
+== b489_s0of1.txt
+# n 9 kmin 5 kmax 5 P 512 b 489 msub 1 j 0 read 4303316 kept 4303316
+9 5 1004853 342169435440
+== b490_s0of1.txt
+# n 9 kmin 5 kmax 5 P 512 b 490 msub 1 j 0 read 5855949 kept 5855949
+9 5 1559782 538183319688
+== b491_s0of1.txt
+# n 9 kmin 5 kmax 5 P 512 b 491 msub 1 j 0 read 6940841 kept 6940841
+9 5 1764103 592714779426
+== b492_s0of1.txt
+# n 9 kmin 5 kmax 5 P 512 b 492 msub 1 j 0 read 7647868 kept 7647868
+9 5 1957149 680794609572
+== b493_s0of1.txt
+# n 9 kmin 5 kmax 5 P 512 b 493 msub 1 j 0 read 3406751 kept 3406751
+9 5 918582 312961247298
+== b494_s0of1.txt
+# n 9 kmin 5 kmax 5 P 512 b 494 msub 1 j 0 read 9972756 kept 9972756
+9 5 1716169 590861010600
+== b495_s0of1.txt
+# n 9 kmin 5 kmax 5 P 512 b 495 msub 1 j 0 read 4942449 kept 4942449
+9 5 1157987 394499844900
+== b496_s0of1.txt
+# n 9 kmin 5 kmax 5 P 512 b 496 msub 1 j 0 read 4284762 kept 4284762
+9 5 955238 327020366925
+== b497_s0of1.txt
+# n 9 kmin 5 kmax 5 P 512 b 497 msub 1 j 0 read 5657268 kept 5657268
+9 5 1242147 421896389292
+== b498_s0of1.txt
+# n 9 kmin 5 kmax 5 P 512 b 498 msub 1 j 0 read 5800281 kept 5800281
+9 5 2208757 749073708180
+== b499_s0of1.txt
+# n 9 kmin 5 kmax 5 P 512 b 499 msub 1 j 0 read 4417525 kept 4417525
+9 5 1137235 383964734664
+== b500_s0of1.txt
+# n 9 kmin 5 kmax 5 P 512 b 500 msub 1 j 0 read 7337362 kept 7337362
+9 5 1241155 414505212660
+== b501_s0of1.txt
+# n 9 kmin 5 kmax 5 P 512 b 501 msub 1 j 0 read 3695247 kept 3695247
+9 5 997491 339002608140
+== b502_s0of1.txt
+# n 9 kmin 5 kmax 5 P 512 b 502 msub 1 j 0 read 6500535 kept 6500535
+9 5 1361391 463310129520
+== b503_s0of1.txt
+# n 9 kmin 5 kmax 5 P 512 b 503 msub 1 j 0 read 4545346 kept 4545346
+9 5 1091036 372858609060
+== b504_s0of1.txt
+# n 9 kmin 5 kmax 5 P 512 b 504 msub 1 j 0 read 8158506 kept 8158506
+9 5 1818943 622409875668
+== b505_s0of1.txt
+# n 9 kmin 5 kmax 5 P 512 b 505 msub 1 j 0 read 2982361 kept 2982361
+9 5 827436 279707131116
+== b506_s0of1.txt
+# n 9 kmin 5 kmax 5 P 512 b 506 msub 1 j 0 read 9643788 kept 9643788
+9 5 2158062 745225810560
+== b507_s0of1.txt
+# n 9 kmin 5 kmax 5 P 512 b 507 msub 1 j 0 read 9218375 kept 9218375
+9 5 1486271 500987253312
+== b508_s0of1.txt
+# n 9 kmin 5 kmax 5 P 512 b 508 msub 1 j 0 read 3349642 kept 3349642
+9 5 800977 270606765240
+== b509_s0of1.txt
+# n 9 kmin 5 kmax 5 P 512 b 509 msub 1 j 0 read 5881115 kept 5881115
+9 5 1390672 472751081208
+== b510_s0of1.txt
+# n 9 kmin 5 kmax 5 P 512 b 510 msub 1 j 0 read 4800228 kept 4800228
+9 5 1376459 475023722040
+== b511_s0of1.txt
+# n 9 kmin 5 kmax 5 P 512 b 511 msub 1 j 0 read 4856611 kept 4856611
+9 5 1488211 511947252432
