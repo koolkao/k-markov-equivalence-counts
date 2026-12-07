@@ -13,6 +13,17 @@ set S ⊆ V \ {u, v} with |S| <= k (0 <= k <= n-2).
 - **The ends of the range.** k = n-2 is ordinary Markov equivalence. k = 0 compares only marginal
   independences.
 
+## OEIS entries
+
+These counts are in the On-Line Encyclopedia of Integer Sequences (published December 2026):
+
+- [A402733](https://oeis.org/A402733): T(n,k), labeled DAGs (triangle read by rows).
+- [A402734](https://oeis.org/A402734): U(n,k), unlabeled DAGs (triangle read by rows).
+- [A402735](https://oeis.org/A402735): the number of Markov equivalence classes of DAGs on n unlabeled
+  nodes, the right edge U(n,n-2) of A402734.
+
+The OEIS entries currently list rows n <= 8. Row n = 9 is in this repository (`results_exact.txt`).
+
 The counts are computed by brute force from the definition, with no characterization theorem. Two
 independent methods are used:
 
@@ -161,7 +172,7 @@ with a control query that finds A007984). None of these were found:
 - the unlabeled Markov equivalence class counts 2, 5, 20, 142, 2201.
 
 The n = 8 terms were added later, in v1.1.0, the n = 9 terms for k <= 2 in v1.2.0, and the rest of
-row n = 9 in v1.3.0. `oeis_search_2026-12-02.txt` records searches for each new n = 9 term (labeled k = 3..6, unlabeled
+row n = 9 in v1.3.0 (v1.3.1 adds the OEIS A-numbers). `oeis_search_2026-12-02.txt` records searches for each new n = 9 term (labeled k = 3..6, unlabeled
 k = 3..7), with a control query (T(9,7)) that finds A007984; none of the new terms was found.
 
 A full-text review of the literature found no published counts of these classes for 1 <= k <= n-3.
